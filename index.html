@@ -1,54 +1,925 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#17243a"><link rel="manifest" href="manifest.webmanifest"><title>管工事クエスト｜1級管工事 第二次検定</title><style>
-:root{--navy:#17243a;--navy2:#243752;--gold:#f0bd63;--bg:#f3f5f8;--ink:#202b3b;--muted:#69778a;--line:#e1e6ed;--green:#26835d;--red:#c34c4c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif}.app{max-width:960px;margin:auto;min-height:100vh;padding-bottom:40px}.hero{background:linear-gradient(135deg,#17243a,#304d70);color:white;padding:24px 20px 20px;border-radius:0 0 24px 24px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:800;letter-spacing:.04em}.tag{font-size:11px;border:1px solid #ffffff55;padding:5px 9px;border-radius:20px}.hero h1{font-size:23px;margin:18px 0 4px}.hero p{margin:0;color:#d7e0ed;font-size:13px}.profile{display:flex;align-items:center;gap:15px;margin-top:20px;background:#ffffff12;border:1px solid #ffffff25;padding:13px;border-radius:16px}.avatar{width:66px;height:66px;border-radius:18px;background:linear-gradient(145deg,#ffe1a3,#e89a4d);display:grid;place-items:center;font-size:38px;box-shadow:inset 0 0 0 3px #ffffff55}.grow{flex:1;min-width:0}.level{font-size:13px;color:#ffdb9b;font-weight:800}.xpbar{height:8px;background:#ffffff28;border-radius:10px;overflow:hidden;margin:7px 0 4px}.xpbar i{display:block;height:100%;background:var(--gold);width:0}.small{font-size:11px;color:#d8e0ea}.stats{display:flex;gap:16px;font-size:12px;margin-top:8px;color:#e6edf6}.tabs{display:flex;gap:7px;padding:14px 14px 4px;overflow:auto}.tabs button{border:0;background:white;color:#536174;border-radius:12px;padding:10px 13px;font-weight:700;white-space:nowrap}.tabs button.active{background:var(--navy);color:white}.main{padding:12px 14px}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:17px;margin-bottom:13px;box-shadow:0 3px 12px #23344d08}.panel h2{font-size:17px;margin:0 0 12px}.muted{color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.metric{background:#f7f9fb;border-radius:13px;padding:13px}.metric b{font-size:24px;display:block}.metric span{font-size:11px;color:var(--muted)}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.btn{border:0;border-radius:12px;padding:12px 15px;background:var(--navy);color:white;font-weight:800;cursor:pointer}.btn.gold{background:var(--gold);color:#332711}.btn.light{background:#edf1f6;color:#34445a}.btn:disabled{opacity:.4}.full{width:100%}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid var(--line);background:white;padding:7px 10px;border-radius:20px;font-size:12px}.chip.sel{background:#e8eef6;border-color:#b8c7d9;color:#1e3858;font-weight:700}.qtitle{font-size:18px;font-weight:800;line-height:1.55;margin:13px 0}.qmeta{font-size:11px;color:var(--muted)}.choice{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:13px;margin:9px 0;cursor:pointer;background:white}.choice:hover{border-color:#9aacc1}.choice .letter{width:25px;height:25px;flex:none;border-radius:8px;background:#edf1f6;display:grid;place-items:center;font-size:12px;font-weight:800}.choice.picked{border-color:#4c739d;background:#f0f5fa}.choice.correct{border-color:#2b9a6a;background:#eff9f4}.choice.wrong{border-color:#d16b6b;background:#fff3f3}.feedback{padding:13px;border-radius:12px;margin:12px 0;font-size:13px;line-height:1.65}.feedback.good{background:#eff9f4;color:#176443}.feedback.bad{background:#fff3f3;color:#923737}.bar{height:9px;background:#edf0f4;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:#5b83ac}.topic{margin:12px 0}.topicline{display:flex;justify-content:space-between;font-size:12px;margin-bottom:5px}.hidden{display:none!important}.quest{border:1px solid var(--line);border-radius:14px;padding:13px;margin:9px 0}.badge{font-size:10px;border-radius:20px;padding:4px 8px;background:#edf1f6;color:#4e5d70}.badge.weak{background:#fff0e8;color:#a34f27}.badge.strong{background:#eaf7f0;color:#24734f}.footer{text-align:center;color:#8994a3;font-size:11px;padding:15px}.notice{font-size:12px;color:#69778a;line-height:1.7}.input{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;font:inherit} @media(min-width:700px){.main{padding:16px 20px}.grid{grid-template-columns:repeat(4,1fr)}.hero{padding:28px 28px 22px}.qtitle{font-size:20px}}
-</style></head><body><div class="app"><header class="hero"><div class="top"><div class="brand">⚙ 管工事クエスト</div><span class="tag">SECONDARY EXAM TRAINER</span></div><h1>1級管工事施工管理技術検定<br>第二次検定 対策アプリ</h1><p>学ぶ・解く・育てる。毎日の積み重ねを合格力へ。</p><div class="profile"><div class="avatar" id="avatar">🧑‍🔧</div><div class="grow"><div class="level" id="level">Lv.1 見習い施工管理技士</div><div class="xpbar"><i id="xpfill"></i></div><div class="small" id="xptext">0 / 100 XP</div><div class="stats"><span>⭐ <b id="totalxp">0</b> XP</span><span>🔥 <b id="streak">0</b>日連続</span><span>🏅 <b id="rank">E</b>ランク</span></div></div></div></header>
-<nav class="tabs"><button class="active" data-tab="home">ホーム</button><button data-tab="quiz">4択トレーニング</button><button data-tab="stats">実力分析</button><button data-tab="character">キャラクター</button><button data-tab="review">復習リスト</button></nav><main class="main">
-<section id="home" class="view"><div class="panel"><div class="row"><h2>今日の学習</h2><span class="badge">DAILY QUEST</span></div><div class="grid"><div class="metric"><b id="todayDone">0</b><span>今日の解答数</span></div><div class="metric"><b id="todayCorrect">0%</b><span>今日の正答率</span></div><div class="metric"><b id="allDone">0</b><span>累計解答数</span></div><div class="metric"><b id="allRate">—</b><span>累計正答率</span></div></div><p class="muted" style="margin:13px 0 0">1日5問を目安に、苦手分野を少しずつ攻略しましょう。</p><button class="btn gold full" style="margin-top:14px" onclick="startQuiz('all')">冒険を始める ▶</button></div>
-<div class="panel"><h2>分野別の習熟度</h2><div id="homeTopics"></div></div><div class="panel"><h2>今日のおすすめクエスト</h2><div id="recommend"></div></div><div class="panel"><h2>試験構成（添付テキストより）</h2><p class="notice">添付資料では、第二次検定は記述・記入式を中心に5問構成。設備全般が必須、工程管理・安全管理が必須、空調設備・衛生設備は選択問題として整理されています。アプリでは記述テーマを4択形式に置き換え、知識の確認と弱点分析を行います。</p><p class="muted">※本アプリの4択は学習用に再構成した問題です。実際の試験の解答形式を再現するものではありません。</p></div></section>
-<section id="quiz" class="view hidden"><div class="panel"><div class="row"><h2>4択トレーニング</h2><span class="badge" id="qcount">全問</span></div><div class="filters" id="filters"></div><div class="row"><span class="qmeta" id="progress">問題を選んでスタート</span><button class="btn light" onclick="startQuiz(currentFilter)">出題し直す</button></div><div id="questionArea"><p class="muted">分野を選択して「出題スタート」を押してください。</p><button class="btn full" onclick="startQuiz(currentFilter)">出題スタート</button></div></div></section>
-<section id="stats" class="view hidden"><div class="panel"><h2>実力分析</h2><div class="grid"><div class="metric"><b id="sTotal">0</b><span>解答数</span></div><div class="metric"><b id="sRate">—</b><span>正答率</span></div><div class="metric"><b id="sWeak">—</b><span>最も苦手な分野</span></div><div class="metric"><b id="sStrong">—</b><span>最も得意な分野</span></div></div></div><div class="panel"><h2>分野別 正答率・判定</h2><div id="topicAnalysis"></div></div><div class="panel"><h2>学習アドバイス</h2><div id="advice" class="notice"></div></div></section>
-<section id="character" class="view hidden"><div class="panel"><h2>キャラクター育成</h2><div class="profile" style="background:#f4f7fa;border-color:#e3e9f0;color:#25344a"><div class="avatar" id="avatar2">🧑‍🔧</div><div class="grow"><div class="level" style="color:#9b681b" id="charLevel">Lv.1 見習い施工管理技士</div><b id="charTitle">配管見習い</b><p class="muted" id="charDesc">問題を解いて経験値を獲得し、施工管理の達人を目指そう。</p></div></div><div style="margin-top:16px"><div class="row"><b>経験値</b><span class="muted" id="charXP">0 XP</span></div><div class="bar"><i id="charBar" style="width:0%"></i></div></div><div class="grid" style="margin-top:14px"><div class="metric"><b id="statKnowledge">1</b><span>知識</span></div><div class="metric"><b id="statSkill">1</b><span>判断力</span></div><div class="metric"><b id="statFocus">1</b><span>集中力</span></div><div class="metric"><b id="statTrust">1</b><span>信頼度</span></div></div><p class="notice" style="margin-top:14px">正解で経験値を獲得。連続正解や苦手分野の克服でボーナスが加算されます。レベル・能力値は学習履歴に応じて成長します。</p></div><div class="panel"><h2>称号コレクション</h2><div id="titles"></div></div></section>
-<section id="review" class="view hidden"><div class="panel"><h2>復習リスト</h2><p class="muted">間違えた問題と「あとで復習」にした問題が表示されます。</p><div id="reviewList"></div></div></section>
-</main><div class="footer">学習データはこの端末のブラウザ内に保存されます（LocalStorage）。</div></div>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="1級管工事施工管理技術検定 第二次検定の4択学習・弱点分析・RPG育成アプリ">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>管工事クエスト｜1級管工事 第二次検定 攻略アプリ</title>
+<style>
+:root{
+  --bg:#0b1220; --bg2:#111c30; --card:#16233a; --card2:#1c2c46;
+  --line:#26395a; --txt:#e8eefb; --dim:#93a4c4;
+  --cyan:#38d6d6; --blue:#4d8dff; --gold:#ffc857; --red:#ff6b6b; --green:#4ade80;
+  --purple:#a78bfa;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:radial-gradient(1200px 600px at 50% -10%,#173055 0%,#0b1220 55%,#070d18 100%);
+  color:var(--txt); font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,-apple-system,"Segoe UI",Meiryo,sans-serif;
+  line-height:1.65; min-height:100vh; padding-bottom:86px;
+}
+.wrap{max-width:820px;margin:0 auto;padding:14px 14px 30px}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:.01em}
+/* header */
+header{
+  position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);
+  background:rgba(11,18,32,.86);border-bottom:1px solid var(--line);
+}
+.hd{max-width:820px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-size:15px;font-weight:800;letter-spacing:.02em}
+.logo span{color:var(--cyan)}
+.hd .lvchip{
+  margin-left:auto;font-size:12px;font-weight:800;color:#06202a;
+  background:linear-gradient(135deg,var(--cyan),#7ef0c0);border-radius:999px;padding:4px 11px;white-space:nowrap
+}
+/* player card */
+.pcard{
+  position:relative;overflow:hidden;border-radius:20px;padding:16px;margin-top:14px;
+  background:linear-gradient(150deg,#1b2e4d 0%,#16233a 60%,#131f33 100%);
+  border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.35)
+}
+.pcard:before{
+  content:"";position:absolute;inset:-40% -20% auto auto;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(56,214,214,.28),transparent 65%);pointer-events:none
+}
+.prow{display:flex;gap:14px;align-items:center;position:relative}
+.ava{
+  width:74px;height:74px;flex:0 0 74px;border-radius:20px;display:grid;place-items:center;font-size:38px;
+  background:radial-gradient(circle at 30% 25%,#2c4a75,#152238);border:1px solid #33507d;
+  box-shadow:0 0 0 3px rgba(56,214,214,.14),inset 0 0 22px rgba(56,214,214,.12)
+}
+.ava.rankup{animation:pop .7s ease}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.18) rotate(-6deg)}100%{transform:scale(1)}}
+.pname{font-size:17px;font-weight:800}
+.ptitle{font-size:11.5px;color:var(--cyan);font-weight:700;letter-spacing:.06em}
+.pmeta{font-size:11.5px;color:var(--dim);margin-top:2px}
+.xpbar{height:9px;border-radius:99px;background:#0d1728;margin-top:11px;overflow:hidden;border:1px solid #22344e}
+.xpfill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#38d6d6,#4d8dff 60%,#a78bfa);transition:width .6s cubic-bezier(.3,1.4,.5,1)}
+.xptxt{display:flex;justify-content:space-between;font-size:10.5px;color:var(--dim);margin-top:5px;font-variant-numeric:tabular-nums}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:13px}
+.stat{background:rgba(10,18,32,.6);border:1px solid #22344e;border-radius:12px;padding:8px 9px}
+.stat .k{font-size:10px;color:var(--dim);letter-spacing:.05em}
+.stat .v{font-size:16px;font-weight:800;font-variant-numeric:tabular-nums}
+.stat .bar{height:4px;background:#0c1626;border-radius:9px;margin-top:5px;overflow:hidden}
+.stat .bar i{display:block;height:100%;border-radius:9px}
+/* nav */
+nav{
+  position:fixed;bottom:0;left:0;right:0;z-index:60;background:rgba(9,15,26,.96);
+  border-top:1px solid var(--line);backdrop-filter:blur(12px)
+}
+.nv{max-width:820px;margin:0 auto;display:grid;grid-template-columns:repeat(7,1fr)}
+.nv button{
+  background:none;border:0;color:var(--dim);font-size:10.5px;font-family:inherit;font-weight:700;
+  padding:9px 2px 11px;display:grid;gap:3px;justify-items:center;cursor:pointer
+}
+.nv button .ic{font-size:17px;opacity:.7}
+.nv button.on{color:var(--cyan)}
+.nv button.on .ic{opacity:1;filter:drop-shadow(0 0 8px rgba(56,214,214,.6))}
+/* generic */
+.sec{margin-top:18px}
+.sech{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+.sech h2{font-size:14px}
+.sech .sub{font-size:10.5px;color:var(--dim);margin-left:auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.btn{
+  display:block;width:100%;text-align:left;cursor:pointer;font-family:inherit;color:var(--txt);
+  background:linear-gradient(135deg,#1d3355,#17263d);border:1px solid #2c4a75;border-radius:14px;
+  padding:12px 14px;font-size:13.5px;font-weight:700;transition:.15s;margin-bottom:9px
+}
+.btn:hover{border-color:var(--cyan);transform:translateY(-1px)}
+.btn small{display:block;font-weight:600;font-size:11px;color:var(--dim);margin-top:2px}
+.btn.primary{background:linear-gradient(135deg,#1a6f8f,#155a86);border-color:#2e9fb8}
+.btn.weak{background:linear-gradient(135deg,#5b2340,#3d1a2e);border-color:#8b3a5e}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.cats{display:grid;gap:9px}
+.catrow{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:10px 12px}
+.catrow .nm{font-size:12.5px;font-weight:800}
+.catrow .cnt{font-size:10px;color:var(--dim)}
+.catrow .pct{margin-left:auto;font-weight:800;font-size:13px;font-variant-numeric:tabular-nums}
+.tag{font-size:9.5px;font-weight:800;padding:2px 8px;border-radius:99px;letter-spacing:.04em;white-space:nowrap}
+.tag.good{background:rgba(74,222,128,.14);color:#7ff0a8;border:1px solid rgba(74,222,128,.35)}
+.tag.mid{background:rgba(255,200,87,.13);color:#ffd77e;border:1px solid rgba(255,200,87,.32)}
+.tag.bad{background:rgba(255,107,107,.14);color:#ff9b9b;border:1px solid rgba(255,107,107,.35)}
+.tag.none{background:rgba(147,164,196,.12);color:var(--dim);border:1px solid #2b3d59}
+.mini{height:5px;border-radius:9px;background:#0d1728;overflow:hidden;margin-top:6px}
+.mini i{display:block;height:100%;border-radius:9px}
+/* quiz */
+.qhead{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--dim);margin-bottom:10px}
+.qhead .prog{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:800;color:var(--cyan)}
+.qtext{font-size:15.5px;font-weight:800;line-height:1.62;margin:2px 0 14px}
+.choices{display:grid;gap:9px}
+.ch{
+  display:flex;gap:11px;align-items:flex-start;text-align:left;cursor:pointer;font-family:inherit;
+  background:#16233a;border:1.5px solid #2b3d59;border-radius:14px;padding:12px 13px;color:var(--txt);
+  font-size:13.5px;font-weight:600;line-height:1.55;transition:.14s
+}
+.ch:hover{border-color:#3f6fa8;background:#1a2942}
+.ch .num{
+  flex:0 0 24px;height:24px;border-radius:8px;display:grid;place-items:center;font-size:11.5px;font-weight:800;
+  background:#0f1b2d;color:var(--dim);border:1px solid #2b3d59
+}
+.ch.ok{border-color:var(--green);background:rgba(74,222,128,.1)}
+.ch.ok .num{background:var(--green);color:#04220f;border-color:var(--green)}
+.ch.ng{border-color:var(--red);background:rgba(255,107,107,.1)}
+.ch.ng .num{background:var(--red);color:#2a0505;border-color:var(--red)}
+.ch:disabled{cursor:default}
+.fb{border-radius:15px;padding:13px;margin-top:13px;border:1px solid var(--line);background:#111d30;animation:slide .28s ease}
+@keyframes slide{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fb .ttl{font-size:13px;font-weight:800;display:flex;align-items:center;gap:7px}
+.fb.good .ttl{color:var(--green)} .fb.bad .ttl{color:var(--red)}
+.fb .exp{font-size:13px;margin-top:7px;line-height:1.68}
+.fb .src{font-size:10.5px;color:var(--dim);margin-top:8px;border-top:1px dashed #26395a;padding-top:7px}
+.fb .expgain{margin-left:auto;font-size:12px;font-weight:800;color:var(--gold)}
+/* toasts / levelup */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(14px);z-index:99;
+  background:linear-gradient(135deg,#1d3a5e,#12233a);border:1px solid var(--cyan);color:var(--txt);
+  padding:10px 16px;border-radius:99px;font-size:12.5px;font-weight:800;opacity:0;transition:.35s;pointer-events:none;
+  box-shadow:0 10px 30px rgba(0,0,0,.5);white-space:nowrap
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.lvlg{
+  position:fixed;inset:0;z-index:120;display:none;place-items:center;background:rgba(4,8,15,.82);backdrop-filter:blur(5px)
+}
+.lvlg.on{display:grid}
+.lvlbox{
+  text-align:center;padding:30px 26px;border-radius:24px;max-width:330px;
+  background:radial-gradient(circle at 50% 0%,#2a4a72,#101c2e);border:1px solid var(--gold);
+  box-shadow:0 0 60px rgba(255,200,87,.35);animation:pop .5s ease
+}
+.lvlbox .big{font-size:46px}
+.lvlbox h3{font-size:19px;color:var(--gold);margin:8px 0 4px}
+.lvlbox p{font-size:12.5px;color:var(--dim);margin:0 0 16px}
+/* badges */
+.badges{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bg{background:#111d30;border:1px solid #22344e;border-radius:13px;padding:9px 5px;text-align:center;opacity:.34}
+.bg.on{opacity:1;border-color:rgba(255,200,87,.5);background:linear-gradient(160deg,#26364f,#16233a);box-shadow:0 0 16px rgba(255,200,87,.12)}
+.bg .i{font-size:20px}
+.bg .n{font-size:8.5px;font-weight:800;color:var(--dim);margin-top:3px;line-height:1.25}
+.bg.on .n{color:var(--gold)}
+/* list */
+.qitem{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-bottom:1px solid #1e2e46;font-size:12px}
+.qitem:last-child{border-bottom:0}
+.qitem .st{flex:0 0 20px;font-size:13px}
+.qitem .tx{flex:1;color:#c9d6ec;line-height:1.5}
+.qitem .pg{font-size:9.5px;color:#6f83a3;margin-top:3px}
+.done{color:var(--green)} .wkg{color:var(--red)} .un{color:#5b6d8c}
+/* rank stages */
+.stages{display:grid;gap:7px}
+.stg{display:flex;align-items:center;gap:10px;font-size:11.5px;color:var(--dim);padding:7px 10px;border-radius:11px;border:1px solid transparent}
+.stg.done{background:rgba(56,214,214,.07);border-color:rgba(56,214,214,.3);color:var(--txt)}
+.stg.cur{background:linear-gradient(90deg,rgba(56,214,214,.16),rgba(56,214,214,.02));border-color:var(--cyan);color:#fff;font-weight:800}
+.stg .e{font-size:17px}
+.hide{display:none!important}
+.flex{display:flex;gap:8px}
+.flex>*{flex:1}
+.note{font-size:10.5px;color:#7d90b0;line-height:1.6;margin-top:10px}
+.reset{width:auto;display:inline-block;padding:6px 12px;font-size:11px;background:#1a2233;border:1px solid #33435e;border-radius:9px;color:var(--dim);font-weight:700;cursor:pointer;font-family:inherit}
+@media(max-width:400px){
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .badges{grid-template-columns:repeat(4,1fr)}
+  .qtext{font-size:14.5px}
+}
+
+textarea{width:100%;box-sizing:border-box;background:#0c1626;color:var(--txt);border:1px solid #314967;border-radius:10px;padding:11px;font:13px/1.65 inherit;resize:vertical;min-height:120px}
+.techitem{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px;margin:8px 0;cursor:pointer}
+.techitem b{font-size:13px}.techitem p{font-size:11px;color:var(--dim);line-height:1.6;margin:5px 0 0}
+.rubric{display:grid;grid-template-columns:1fr 70px;gap:7px;align-items:center;margin:7px 0;font-size:12px}
+.rubric select{background:#0c1626;color:var(--txt);border:1px solid #314967;border-radius:7px;padding:7px}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hd">
+    <div class="logo">管工事<span>クエスト</span></div>
+    <div class="lvchip" id="hdLv">Lv.1</div>
+  </div>
+</header>
+
+<nav>
+  <div class="nv">
+    <button data-tab="home" class="on"><span class="ic">🏠</span>ホーム</button>
+    <button data-tab="play"><span class="ic">⚔️</span>学習</button>
+    <button data-tab="weak"><span class="ic">🎯</span>苦手</button>
+    <button data-tab="dex"><span class="ic">📖</span>図鑑</button>
+    <button data-tab="status"><span class="ic">📊</span>成績</button>
+    <button data-tab="tech"><span class="ic">✍️</span>技術記述</button>
+    <button data-tab="mock"><span class="ic">⏱️</span>模擬試験</button>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ===== HOME ===== -->
+  <section id="tab-home">
+    <div class="pcard">
+      <div class="prow">
+        <div class="ava" id="ava">🧑‍🔧</div>
+        <div style="flex:1;min-width:0">
+          <div class="ptitle" id="pTitle">見習い・タケル</div>
+          <div class="pname" id="pName">配管見習い</div>
+          <div class="pmeta" id="pMeta">まだ現場に出たばかり。まずは1問正解しよう。</div>
+        </div>
+      </div>
+      <div class="xpbar"><div class="xpfill" id="xpfill"></div></div>
+      <div class="xptxt"><span id="xpTxt">0 / 70 EXP</span><span id="streakTxt">連続正解 0</span></div>
+      <div class="stats">
+        <div class="stat"><div class="k">知識</div><div class="v" id="stK">10</div><div class="bar"><i id="stKb" style="background:linear-gradient(90deg,#4d8dff,#38d6d6)"></i></div></div>
+        <div class="stat"><div class="k">段取り</div><div class="v" id="stP">10</div><div class="bar"><i id="stPb" style="background:linear-gradient(90deg,#a78bfa,#4d8dff)"></i></div></div>
+        <div class="stat"><div class="k">安全</div><div class="v" id="stS">10</div><div class="bar"><i id="stSb" style="background:linear-gradient(90deg,#ffc857,#ff8f5e)"></i></div></div>
+      </div>
+    </div>
+
+    <div class="note"><b>問題データの検証状況：</b>147問は収録済みですが、原資料との全件逐次照合は継続中です。正答・解説は「検証済み」とは扱わず、法令数値や施工条件は最新の設計図書・仕様書・適用基準でも確認してください。</div>
+    <div class="sec">
+      <div class="sech"><h2>今日のクエスト</h2><span class="sub" id="todayCnt">本日 0問</span></div>
+      <button class="btn primary" id="btnQuick">▶ 10問クエストをはじめる<small>全分野からランダムに10問</small></button>
+      <button class="btn weak" id="btnWeakHome">🎯 苦手だけ集中特訓<small id="weakHomeSub">苦手な問題：0問</small></button>
+    </div>
+
+    <div class="sec">
+      <div class="sech"><h2>分野別の攻略状況</h2><span class="sub">得意／苦手がひと目でわかる</span></div>
+      <div class="cats" id="catList"></div>
+    </div>
+
+    <div class="sec">
+      <div class="sech"><h2>称号（バッジ）</h2><span class="sub" id="badgeCnt">0 / 12</span></div>
+      <div class="card"><div class="badges" id="badgeGrid"></div></div>
+    </div>
+
+    <div class="sec">
+      <div class="sech"><h2>成長のあしあと</h2></div>
+      <div class="card"><div class="stages" id="stageList"></div></div>
+    </div>
+    <div class="note"><strong>学習上の注意：</strong> 本アプリの4択は記述式の知識・判断を確認するための学習用変換問題であり、本試験の解答形式そのものではありません。添付資料の試験制度改正説明では、令和6年度以降、工程管理・安全管理が必須となり、受検者自身の経験に基づく解答を求める設問は見直されています。「施工経験記述」カテゴリーは過年度形式・経験知識の参考学習として扱ってください。<br><br>出典：添付PDF『1級管工事2026（第二次検定 テキスト＆過去問題集）』の記載内容をもとに構成。進捗はこの端末のブラウザ内（localStorage）に保存されます。</div>
+  </section>
+
+  <!-- ===== PLAY ===== -->
+  <section id="tab-play" class="hide">
+    <div id="setup">
+      <div class="sech"><h2>分野を選んで出題</h2></div>
+      <div class="cats" id="startCats"></div>
+      <div class="sec">
+        <div class="sech"><h2>まとめて挑戦</h2></div>
+        <button class="btn primary" id="btnRandom20">▶ ランダム20問<small>全分野シャッフル</small></button>
+        <button class="btn" id="btnAll">▶ 全問チャレンジ<small id="allSub"></small></button>
+      </div>
+    </div>
+
+    <div id="quiz" class="hide">
+      <div class="qhead">
+        <span class="tag mid" id="qCat">分野</span>
+        <span class="prog" id="qProg">1 / 10</span>
+      </div>
+      <div class="card">
+        <div class="qtext" id="qText"></div>
+        <div class="choices" id="qChoices"></div>
+        <div id="qFb"></div>
+      </div>
+      <div class="flex" style="margin-top:12px">
+        <button class="btn" id="btnQuit" style="margin-bottom:0">中断して戻る</button>
+        <button class="btn primary hide" id="btnNext" style="margin-bottom:0">次の問題へ ▶</button>
+      </div>
+    </div>
+
+    <div id="result" class="hide">
+      <div class="pcard" style="text-align:center">
+        <div style="font-size:40px" id="resEmoji">🎉</div>
+        <h2 style="font-size:18px;margin-top:6px" id="resTitle">クエスト完了！</h2>
+        <div style="font-size:13px;color:var(--dim);margin-top:4px" id="resSub"></div>
+        <div style="display:flex;gap:8px;margin-top:14px">
+          <div class="stat" style="flex:1"><div class="k">正解</div><div class="v" id="resOk">0</div></div>
+          <div class="stat" style="flex:1"><div class="k">獲得EXP</div><div class="v" id="resExp" style="color:var(--gold)">0</div></div>
+          <div class="stat" style="flex:1"><div class="k">正答率</div><div class="v" id="resRate">0%</div></div>
+        </div>
+      </div>
+      <div class="sec" id="resMissWrap">
+        <div class="sech"><h2>復習リスト</h2></div>
+        <div class="card" id="resMiss"></div>
+      </div>
+      <div class="sec">
+        <button class="btn primary" id="btnAgain">もう一度この分野を解く</button>
+        <button class="btn" id="btnHome2">ホームへ戻る</button>
+        <button class="btn weak" id="btnWeakNow">🎯 間違えた問題をいま復習</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WEAK ===== -->
+  <section id="tab-weak" class="hide">
+    <div class="sec" style="margin-top:8px">
+      <div class="sech"><h2>苦手問題ダッシュボード</h2></div>
+      <div class="card">
+        <div id="weakSummary" style="font-size:12.5px;color:var(--dim);line-height:1.7"></div>
+        <div style="margin-top:12px">
+          <button class="btn weak" id="btnWeakStart" style="margin-bottom:0">🎯 苦手だけ出題する<small id="weakSub">—</small></button>
+        </div>
+      </div>
+    </div>
+    <div class="sec">
+      <div class="sech"><h2>苦手リスト（正答率の低い順）</h2><span class="sub" id="weakCount"></span></div>
+      <div class="card" style="padding:4px 0"><div id="weakList"></div></div>
+    </div>
+    <div class="sec">
+      <div class="sech"><h2>得意リスト</h2><span class="sub" id="strongCount"></span></div>
+      <div class="card" style="padding:4px 0"><div id="strongList"></div></div>
+    </div>
+  </section>
+
+  <!-- ===== DEX ===== -->
+  <section id="tab-dex" class="hide">
+    <div class="sech" style="margin-top:10px"><h2>問題図鑑</h2><span class="sub">○得意 ／ △要復習 ／ ・未挑戦</span></div>
+    <div id="dexBody"></div>
+  </section>
+
+  <!-- ===== STATUS ===== -->
+  <section id="tab-status" class="hide">
+    <div class="sech" style="margin-top:10px"><h2>成績・分析</h2></div>
+    <div class="card">
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+        <div class="stat"><div class="k">解答数</div><div class="v" id="sTotal">0</div></div>
+        <div class="stat"><div class="k">正答率</div><div class="v" id="sRate">0%</div></div>
+        <div class="stat"><div class="k">到達Lv</div><div class="v" id="sLv">1</div></div>
+      </div>
+      <div style="margin-top:14px" id="catBars"></div>
+    </div>
+    <div class="sec">
+      <div class="sech"><h2>弱点の内訳</h2></div>
+      <div class="card"><div id="weakBreak" style="font-size:12.5px;color:var(--dim);line-height:1.8"></div></div>
+    </div>
+    <div class="sec">
+      <div class="sech"><h2>データ管理</h2></div>
+      <div class="card">
+        <div style="font-size:11.5px;color:var(--dim)">学習履歴はこの端末のブラウザ内に保存されます。機種変更・ブラウザ変更に備えて、定期的にバックアップしてください。</div>
+        <div class="flex" style="margin-top:10px;flex-wrap:wrap">
+          <button class="btn" id="btnExport" style="margin-bottom:0">学習データを書き出す</button>
+          <button class="btn" id="btnImport" style="margin-bottom:0">バックアップを読み込む</button>
+          <input id="importFile" type="file" accept="application/json,.json" hidden>
+        </div>
+        <div style="margin-top:10px"><button class="reset" id="btnReset">学習履歴をリセット</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECHNICAL WRITING ===== -->
+  <section id="tab-tech" class="hide">
+    <div class="sech" style="margin-top:10px"><h2>空調・衛生設備 技術的記述トレーニング</h2></div>
+    <div class="note"><b>出題形式の変更に対応：</b>令和6年度以降の見直し説明では、受検者自身の経験に基づく記述問題を取りやめ、空調・衛生設備の選択問題で施工に関する知識・知見を幅広く確認する形式へ見直したとされています。以下は本資料の論点をもとにした学習用記述課題です。模範要点には一般的な学習補足を含み、公式解答ではありません。</div>
+    <div class="sec"><div class="sech"><h2>分野を選択</h2></div><div class="flex">
+      <button class="btn primary" id="btnTechAir">空調設備の記述課題<small>施工・品質・試運転・保守</small></button>
+      <button class="btn" id="btnTechSan">衛生設備の記述課題<small>給排水・給湯・タンク・ポンプ</small></button>
+    </div></div>
+    <div id="techList"></div>
+    <div id="techEditor" class="hide">
+      <div class="card"><div class="tag mid" id="techCat"></div><h3 id="techTitle" style="margin:8px 0"></h3><p id="techPrompt" style="font-size:13px;line-height:1.7"></p>
+      <div class="note" id="techHint"></div>
+      <label style="display:block;margin:12px 0 6px;font-size:12px">あなたの解答（技術的根拠・具体的な施工方法・確認方法を記述）</label>
+      <textarea id="techAnswer" rows="7" placeholder="例：施工前に設計図書・機器仕様を確認し……"></textarea>
+      <div class="flex" style="margin-top:10px"><button class="btn primary" id="btnTechSave">解答を保存</button><button class="btn" id="btnTechModel">模範要点・採点観点を表示</button></div>
+      <div id="techModel" class="hide"></div>
+    </div>
+  </section>
+
+  <!-- ===== MOCK EXAM ===== -->
+  <section id="tab-mock" class="hide">
+    <div class="sech" style="margin-top:10px"><h2>本番構成を意識した総合模擬試験</h2></div>
+    <div class="note"><b>構成の根拠：</b>添付資料に記載された令和7年度の例は、記述・記入式5問から4問解答（必須3問＋空調・衛生の選択2問から1問）です。令和8年度も同一とは限らない旨が資料に明記されています。試験時間は資料掲載例の13:15〜16:00（165分）を採用した練習設定です。公式の配点・採点基準は公開情報と異なる可能性があるため、アプリ独自の自己評価として表示します。</div>
+    <div id="mockIntro" class="card">
+      <h3>試験構成（練習用）</h3><ul style="font-size:12px;line-height:1.8;padding-left:20px"><li>問題1：設備全般（必須）</li><li>問題2：工程管理（必須）</li><li>問題3：安全管理（必須）</li><li>問題4：空調設備（選択）</li><li>問題5：衛生設備（選択）</li><li>問題4・5のいずれか1問を選択し、計4問に解答</li></ul>
+      <p style="font-size:11px;color:var(--dim)">165分のタイマー付き。記述解答を入力し、終了後に各問を自己採点します。公式配点を再現するものではありません。</p>
+      <button class="btn primary" id="btnMockStart">模擬試験を開始する</button>
+    </div>
+    <div id="mockRun" class="hide">
+      <div class="card" style="position:sticky;top:4px;z-index:5"><div style="display:flex;justify-content:space-between;align-items:center"><b>残り時間</b><strong id="mockTimer" style="font-size:22px;color:var(--gold)">165:00</strong></div><div class="mini"><i id="mockTimeBar" style="width:100%"></i></div></div>
+      <div id="mockQuestions"></div>
+      <button class="btn primary" id="btnMockSubmit">解答を提出して自己評価へ</button>
+    </div>
+    <div id="mockReview" class="hide"><div class="card"><h3>総合評価</h3><div id="mockScore"></div></div><div id="mockReviewItems"></div><button class="btn" id="btnMockAgain">もう一度模擬試験</button></div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="lvlg" id="lvlg">
+  <div class="lvlbox">
+    <div class="big" id="lvlEmoji">🏆</div>
+    <h3 id="lvlTitle"> LEVEL UP!</h3>
+    <p id="lvlDesc"></p>
+    <button class="btn primary" id="lvlOk" style="margin-bottom:0">受け取る</button>
+  </div>
+</div>
+
 <script>
-const topics=['設備全般','工程管理','安全管理','空調設備','衛生設備'];
-const bank=[
-{id:1,t:'設備全般',q:'ステンレス鋼管をねじ接合する場合の施工上の留意点として、最も適切なものはどれか。',c:['管端のバリを除去し、適切な工具・接合材を用いて施工する','ねじ部には必ず油性塗料を厚く塗布する','ねじ込み後は管を逆方向に回して位置を調整する','異種金属との接触は腐食防止上、積極的に行う'],a:0,e:'管端処理を行い、材料・接合方法に適合した工具と接合材で施工する。ねじ部の過度な損傷や異種金属接触による腐食にも注意する。',src:'添付資料 PDF p.8・p.24（設備全般／配管）'},
-{id:2,t:'設備全般',q:'冷温水配管におけるリバースリターン方式の説明として適切なものはどれか。',c:['各機器への往き管と還り管の配管長を概ね均等にし、流量バランスを取りやすくする','ポンプに近い機器ほど配管抵抗を大きくする方式','還り管を設けず、各機器から直接排水する方式','末端機器だけに流量調整弁を設ける方式'],a:0,e:'リバースリターン方式は、各機器の往き・還りの配管長を概ね均等にし、各機器の流量バランスを取りやすくする方式。',src:'添付資料 PDF p.15（配管／リバースリターン方式）'},
-{id:3,t:'設備全般',q:'排水トラップの主な役割として最も適切なものはどれか。',c:['封水により排水管内の臭気や害虫などが室内へ侵入するのを防ぐ','排水管内の流速を常に一定にする','排水ポンプの吐出圧力を高める','通気管の代わりに排水管内を加圧する'],a:0,e:'排水トラップは封水によって排水管内の臭気などの室内への侵入を防止する。封水切れや自己サイホン作用等に注意する。',src:'添付資料 PDF p.11〜12（排水トラップ）'},
-{id:4,t:'設備全般',q:'排水横主管に接続する排水横枝管の接続方法として、資料の説明に合致するものはどれか。',c:['排水の流れに対して円滑となる方向・角度で接続する','流れに逆らう向きで直角に接続する','管径を問わず必ず上向きに接続する','接続部に段差を設けて流速を高める'],a:0,e:'排水の流れを阻害しないよう、合流方向や接続角度に配慮する。',src:'添付資料 PDF p.11〜12（排水・通気設備）'},
-{id:5,t:'設備全般',q:'ポンプの吸込配管の施工上の留意点として適切なものはどれか。',c:['空気だまりが生じないよう配管し、必要な場合は適切な勾配を確保する','吸込管は吐出管より必ず細くする','ポンプ直前に急激な縮径を設ける','吸込管の高低差は考慮しなくてよい'],a:0,e:'吸込側に空気だまりや過大な圧力損失が生じないように配管する。',src:'添付資料 PDF p.22（ポンプ）'},
-{id:6,t:'設備全般',q:'配管の支持にUボルトを用いる場合について、適切な説明はどれか。',c:['振れ止め等の用途と区別し、配管の固定支持に不適切な使い方をしない','すべての配管支持にUボルトを使用する','熱伸縮を考慮せず強固に締め付ける','支持間隔は管径に関係なく一定とする'],a:0,e:'資料ではUボルトでの支持について、振れ止め用と固定支持の用途を区別するよう示している。',src:'添付資料 PDF p.18（配管の支持）'},
-{id:7,t:'設備全般',q:'排水用硬質塩化ビニルライニング鋼管の接合部に関する記述として適切なものはどれか。',c:['接合部の施工要領に従い、ライニング損傷や漏水を防ぐ','ライニングを全面的に削り取ってから接合する','接合後に管内へ砂を充填する','接合部のボルトは緩い状態で保持する'],a:0,e:'ライニング管は内面被覆を損傷しないよう、指定された接合部材・施工手順を守る。',src:'添付資料 PDF p.17（排水用硬質塩化ビニルライニング鋼管）'},
-{id:8,t:'設備全般',q:'ダクトの防火区画貫通部の処置として適切なものはどれか。',c:['防火区画の性能を損なわないよう、規定に適合する防火ダンパー等を設ける','貫通部の隙間は開放したままとする','ダクトの板厚だけを増せばよい','防火ダンパーは点検できない場所に設置する'],a:0,e:'防火区画貫通部は区画性能を確保する納まりとし、ダンパーの設置・点検性にも配慮する。',src:'添付資料 PDF p.19・p.20（ダクト）'},
-{id:9,t:'設備全般',q:'送風機の特性曲線で示される関係として適切なものはどれか。',c:['風量・静圧・軸動力・効率などの性能関係','配管の腐食速度と水温の関係だけ','建物の階数と必要換気回数の関係だけ','騒音レベルとダクト色の関係'],a:0,e:'送風機の特性曲線は、風量に対する静圧・軸動力・効率等の性能を示す。',src:'添付資料 PDF p.23（送風機）'},
-{id:10,t:'工程管理',q:'ネットワーク工程表におけるクリティカルパスの説明として適切なものはどれか。',c:['工事開始から終了までの経路のうち、所要日数が最も長い経路','作業人数が最も多い経路','費用が最も安い経路','作業数が最も少ない経路'],a:0,e:'クリティカルパスは最長経路であり、その経路上の作業遅延は全体工期に影響するため重点管理が必要。',src:'添付資料 PDF p.47（工程管理の基礎解説）'},
-{id:11,t:'工程管理',q:'クリティカルパス上の作業に遅延が発生した場合、工期短縮の検討で優先すべき対象はどれか。',c:['クリティカルパス上の作業の所要時間','余裕日数が十分にある作業だけ','完了済みの作業','工期に影響しない作業だけ'],a:0,e:'資料では、工期短縮が必要な場合はクリティカルパス上の作業の所要時間を短縮すると説明している。',src:'添付資料 PDF p.47（クリティカルパス）'},
-{id:12,t:'工程管理',q:'フォローアップの目的として適切なものはどれか。',c:['計画工程と実施工程を比較し、遅れや変化に応じて調整する','完成後に施工数量だけを集計する','設計図書を変更せず保管する','作業員の資格証を確認することだけ'],a:0,e:'フォローアップは計画時点の工程表と実際の工程を比較し、工期が変更になった場合などに調整を行うこと。',src:'添付資料 PDF p.47（フォローアップと工期短縮）'},
-{id:13,t:'工程管理',q:'ネットワーク工程表の結合点において、次の作業を開始できる条件はどれか。',c:['その結合点に入ってくる作業がすべて完了していること','入ってくる作業のうち1つが完了していること','最も短い作業だけが完了していること','後続作業の担当者が現場に到着していること'],a:0,e:'結合点に入ってくる矢印の作業がすべて完了した後でなければ、次の作業は開始できない。',src:'添付資料 PDF p.47（ネットワーク工程表の基本ルール）'},
-{id:14,t:'工程管理',q:'トータルフロート（TF）の意味として適切なものはどれか。',c:['工事全体の完成時期に影響を与えずに、その作業を遅らせられる余裕時間','作業開始から終了までの実作業時間','作業員の休憩時間','資材搬入に必要な標準時間'],a:0,e:'TFは、工事全体の工期に影響を与えずに当該作業を遅らせられる余裕時間として理解する。',src:'添付資料 PDF p.47（フロート）'},
-{id:15,t:'安全管理',q:'施工現場で安全衛生管理を進めるうえで、最も適切な基本姿勢はどれか。',c:['作業開始前に危険要因を把握し、作業手順・保護具・立入管理等を具体化する','事故が起きてから対策を決める','熟練者には安全確認を省略する','工程を優先し、危険予知活動を省略する'],a:0,e:'安全管理は事前の危険予知と具体的な予防措置が基本。作業内容・現場条件に応じて対策を明確にする。',src:'添付資料 第3編 安全管理（PDF内の該当章）'},
-{id:16,t:'安全管理',q:'開口部付近で作業を行う場合の安全対策として適切なものはどれか。',c:['手すり・覆い等により墜落防止措置を講じ、必要な表示と点検を行う','開口部の周囲に資材を積み、目印とする','作業者の注意だけに頼る','作業中は覆いを外したままにする'],a:0,e:'開口部には墜落防止のための設備的措置を講じ、作業状況に応じて維持・点検する。',src:'添付資料 第3編 安全管理'},
-{id:17,t:'安全管理',q:'酸素欠乏等のおそれがある場所で作業する際の対応として適切なものはどれか。',c:['作業環境を事前に測定・確認し、必要な換気や監視等の措置を講じる','臭いがなければ安全と判断する','単独作業を原則とし、連絡手段を設けない','作業時間を短くすれば測定は不要'],a:0,e:'酸素欠乏等のおそれがある場所では、作業環境の確認と法令・作業計画に沿った安全措置が必要。',src:'添付資料 第3編 安全管理'},
-{id:18,t:'空調設備',q:'空調設備の試運転・調整で確認する事項として適切なものはどれか。',c:['風量・水量・温度などが設計条件や要求性能を満たすか確認する','機器の外観だけを確認すればよい','運転音が聞こえなければ測定は不要','設定値を確認せず最大能力で運転する'],a:0,e:'試運転・調整では、設計図書や性能要求に基づき風量・水量・温度等を確認・調整する。',src:'添付資料 第4編 空調設備'},
-{id:19,t:'空調設備',q:'冷温水コイルに接続する配管の施工で留意すべき点として適切なものはどれか。',c:['コイルの熱交換性能を損なわないよう、流れ方向や接続方法を確認する','往き管と還り管を任意に接続する','エア抜き・ドレン排出を考慮しない','配管支持を省略して機器ノズルで支える'],a:0,e:'コイルの接続方向、空気抜き、排水、配管荷重の支持等を確認し、機器に無理な力を加えない。',src:'添付資料 第4編 空調設備'},
-{id:20,t:'空調設備',q:'ダクト施工における共板フランジ工法の説明として適切なものはどれか。',c:['ダクト端部を成形し、専用のコーナー金具等を用いて接続する工法','ダクトを接着剤だけで接続する工法','フランジを設けず針金で吊る工法','ダクト内部にモルタルを充填する工法'],a:0,e:'共板フランジ工法はダクト端部を成形し、専用金具等で接続する。接合部の気密・補強・施工要領を守る。',src:'添付資料 PDF p.19（ダクト）'},
-{id:21,t:'衛生設備',q:'給水設備の受水槽を設置する際の基本的な留意点として適切なものはどれか。',c:['点検・清掃ができるスペースを確保し、汚染防止と維持管理に配慮する','点検口を設けず密閉する','排水設備を設けない','給水管と排水管を直接連結する'],a:0,e:'受水槽は衛生確保と維持管理のため、点検・清掃スペース、排水、越流、通気等に配慮する。',src:'添付資料 第5編 衛生設備'},
-{id:22,t:'衛生設備',q:'排水通気設備における通気管の主な目的として適切なものはどれか。',c:['排水管内の圧力変動を緩和し、トラップの封水を保護する','排水を加熱して流速を上げる','排水管内を常時負圧にする','給水圧力を増加させる'],a:0,e:'通気管は排水時の管内圧力変動を緩和し、トラップの封水破壊を防ぐ役割を持つ。',src:'添付資料 PDF p.11〜12（排水・通気系統）'},
-{id:23,t:'衛生設備',q:'排水横管の勾配を確保する主な理由として適切なものはどれか。',c:['排水を円滑に流し、汚物等の停滞・堆積を防ぐため','排水管の重量を軽くするため','排水ポンプの揚程を増やすため','通気管を不要にするため'],a:0,e:'適切な勾配は排水の流下と固形物の搬送を確保し、停滞・堆積を防ぐために必要。',src:'添付資料 第5編 衛生設備'},
-{id:24,t:'衛生設備',q:'給湯設備の配管計画で、熱による伸縮への対応として適切なものはどれか。',c:['伸縮継手や配管ルート・支持方法を検討し、熱伸縮を吸収できるようにする','配管を全区間で完全固定する','伸縮を考慮せず直線最短で施工する','温度変化を避けるため保温材を使用しない'],a:0,e:'給湯配管は温度変化による伸縮を考慮し、伸縮継手・曲がり・支持方法等で応力を適切に処理する。',src:'添付資料 第5編 衛生設備'}
+/* ================= DATA ================= */
+const BANK = [{"id": "g1", "cat": "出題傾向", "q": "1級管工事施工管理技士 第二次検定の試験時間として正しいものはどれか。", "c": ["13:15〜16:00（2時間45分）", "13:00〜16:00（3時間）", "13:30〜16:30（3時間）", "14:00〜17:00（3時間）"], "a": 0, "e": "入室時間は13時00分まで、受検に関する説明が13:00〜13:15、試験時間は13:15〜16:00です。", "p": "p.2 試験日程"}, {"id": "g2", "cat": "出題傾向", "q": "第二次検定の出題数と必要解答数は、令和7年度の例でどうなっているか。", "c": ["5問出題・4問解答", "6問出題・4問解答", "5問出題・5問解答", "4問出題・4問解答"], "a": 0, "e": "記述式5問の出題に対し必要解答数は4問。必須3問（設備全般・工程管理・安全管理）に、選択問題（空調設備・衛生設備）2問から1問を加えます。", "p": "p.3 出題内容"}, {"id": "g3", "cat": "出題傾向", "q": "令和6年度以降の第二次検定における必須問題の組み合わせとして正しいものはどれか。", "c": ["設備全般・工程管理・安全管理", "設備全般・空調設備・衛生設備", "工程管理・安全管理・法規", "設備全般・工程管理・施工経験記述"], "a": 0, "e": "令和6年度の見直しで工程管理と安全管理が必須となり、必須は設備全般・工程管理・安全管理の3問になりました。", "p": "p.3 試験制度改正について"}, {"id": "g4", "cat": "出題傾向", "q": "選択問題の選び方として正しいものはどれか。", "c": ["空調設備と衛生設備の2問のうち1問を選択", "空調設備と施工経験記述のうち1問を選択", "5問すべてから2問を選択", "設備全般と空調設備のうち1問を選択"], "a": 0, "e": "問題4「空調」と問題5「衛生」の2問のうち、1問を選択して解答します。", "p": "p.9 過去の出題傾向"}, {"id": "g5", "cat": "出題傾向", "q": "第二次検定の合格基準点と、目標として示されている得点の組合せはどれか。", "c": ["合格基準は基本的に60%以上、目標は70%以上", "合格基準は基本的に50%以上、目標は60%以上", "合格基準は基本的に70%以上、目標は80%以上", "合格基準は基本的に80%以上、目標は90%以上"], "a": 0, "e": "合格基準点は基本的に60%以上と公表されており、少なくとも70%以上を獲得することを目標とします。", "p": "p.3 合格率"}, {"id": "g6", "cat": "出題傾向", "q": "令和3年度以降、問題1（設備全般）で新たに追加された出題形式はどれか。", "c": ["記述に対して適当なものに○、適当でないものに×を記入する問題", "5つの語群から選ぶ選択問題", "作図のみを求める問題", "英数字で答える計算問題"], "a": 0, "e": "令和3年度から、記述に対して適当なものには○、適当でないものには×を記入する問題が追加され、毎年出題されています。", "p": "p.20 設備全般の出題傾向"}, {"id": "g7", "cat": "出題傾向", "q": "第二次検定の解答方式について正しいものはどれか。", "c": ["すべて記述式で出題される", "マークシート式と記述式の併用", "すべてマークシート式", "パソコン入力方式"], "a": 0, "e": "第二次検定は第一次検定のマークシート式とは異なり、すべて記述式で出題されます。", "p": "p.3 出題形式"}, {"id": "g8", "cat": "出題傾向", "q": "近年の空調設備・衛生設備の問題で求められる記述内容の構成として正しいものはどれか。", "c": ["施工時の留意事項に加え、設備の特徴と特定条件時に特に重要と考え実施すること", "留意事項のみを4つ記述する", "設備の特徴のみを記述する", "工程管理と安全管理の事項のみを記述する"], "a": 0, "e": "令和6年度からは、留意事項の記述に加え、設備の特徴および特定条件時に特に重要と考え実施すること（技術的事項）の記述が求められています。", "p": "p.94・p.124 出題内容・対策"}, {"id": "s1", "cat": "設備全般", "q": "1つのループ通気管が受け持つことができる大便器及び類似の器具の数は、最大でいくつか。", "c": ["7個", "5個", "8個", "10個"], "a": 0, "e": "平屋建て及び多層建物の最上階を除き、1つのループ通気管が受け持てる大便器及び類似の器具の数は最大7個です。8個以上になる場合は、最下流の器具排水管が接続された直後の排水横枝管から通気管を立ち上げ、ループ通気管に接続します。", "p": "p.21 図表2"}, {"id": "s2", "cat": "設備全般", "q": "通気管どうしを接続する場合、その階における最高位の器具のあふれ縁より、どれだけ立ち上げて接続しなければならないか。", "c": ["150mm以上", "75mm以上", "300mm以上", "500mm以上"], "a": 0, "e": "通気管どうしを接続する場合は、その階における最高位の器具のあふれ縁より150mm以上立ち上げて接続します。", "p": "p.22 通気立て管"}, {"id": "s3", "cat": "設備全般", "q": "器具排水管を排水横枝管に合流させる場合の、水平に対する角度の上限として正しいものはどれか。", "c": ["45°以内", "30°以内", "60°以内", "90°以内"], "a": 0, "e": "器具排水管を排水横枝管に合流させる場合は、流れを阻害させないために、水平に対して45°以内の角度で合流させます。", "p": "p.23 器具排水管と排水横枝管施工"}, {"id": "s4", "cat": "設備全般", "q": "通気立て管の下部の接続方法として正しいものはどれか。", "c": ["管径を縮小せず、最低位の排水横枝管より低い位置で排水立て管に接続する", "管径を1サイズ縮小し、最上位の排水横枝管の位置で接続する", "管径を縮小して、排水横主管の上部に接続する", "管径はそのままで、最下位の器具のあふれ縁の高さで接続する"], "a": 0, "e": "通気立て管の下部は管径を縮小せず、最低位の排水横枝管より低い位置で排水立て管に接続するか、または排水横主管に接続しなければなりません。", "p": "p.22 通気立て管"}, {"id": "s5", "cat": "設備全般", "q": "大量の水が排水管に流され、管内に負圧が生じたため、近くの器具のトラップ封水が吸い込まれて機能を失う現象を何というか。", "c": ["誘導サイホン作用（吸出し作用）", "はね出し作用（吹出し現象）", "毛細管作用", "ウォーターハンマー"], "a": 0, "e": "管内が負圧になり封水が吸い込まれる現象を誘導サイホン作用（吸出し作用）といいます。管内の空気圧が上昇して封水が押し出される現象ははね出し作用（吹出し現象）です。", "p": "p.23 図表5・図表6"}, {"id": "s6", "cat": "設備全般", "q": "はね出し作用（吹出し現象）の説明として正しいものはどれか。", "c": ["管内の空気圧が上昇し、器具のトラップ封水が押し出されて失われる現象", "管内が負圧になり、封水が吸い込まれる現象", "配管内で水撃作用により大きな圧力変動が生じる現象", "排水管内にスケールが付着して流下能力が低下する現象"], "a": 0, "e": "下部の排水が流れ落ちる際に管が空気で満たされていると空気圧が上昇し、封水が押し出されてトラップ機能が失われます。これがはね出し作用（吹出し現象）です。", "p": "p.23 図表6"}, {"id": "s7", "cat": "設備全般", "q": "送風機の「作動点」とは、どの交点のことか。", "c": ["送風系の抵抗曲線と送風機の圧力曲線の交点", "送風機の圧力曲線と軸動力曲線の交点", "設計風量とダクト断面積の交点", "効率曲線と回転数曲線の交点"], "a": 0, "e": "送風機の特性曲線は横軸に風量、縦軸に圧力・効率・軸動力を表し、送風系の抵抗曲線と圧力曲線の交点が送風機の作動点です。", "p": "p.46 図表2"}, {"id": "s8", "cat": "設備全般", "q": "送風機の風量調整方法として存在しないものは、次のどれか。", "c": ["圧力曲線調整法", "回転数調整法", "吐出しダンパー調整法", "吸込みベーン調整法"], "a": 0, "e": "風量調整には回転数調整法、吐出しダンパー調整法、吸込みダンパー調整法、スクロールダンパー調整法、吸込みベーン調整法などがあります。「圧力曲線調整法」という方法はありません。", "p": "p.46 送風機の特性"}, {"id": "s9", "cat": "設備全般", "q": "送風系の抵抗曲線の形状について正しいものはどれか。", "c": ["0地点を通る放物曲線になる", "0地点を通る直線になる", "常に水平な直線になる", "風量が増えると圧力が下がる右下がりの曲線になる"], "a": 0, "e": "送風系の抵抗曲線は0地点を通る放物曲線になります。", "p": "p.46 図表2"}, {"id": "s10", "cat": "設備全般", "q": "送風系の抵抗が増加したとき、抵抗曲線はどのように変化するか。", "c": ["勾配が急になる", "勾配が緩やかになる", "曲線が平行移動する", "変化しない"], "a": 0, "e": "送風系の抵抗が増加すると抵抗曲線の勾配は急になり、減少すると緩やかになります。", "p": "p.46 図表2"}, {"id": "s11", "cat": "設備全般", "q": "配管・ダクト・機器等の天井吊下げ用アンカーボルトに関する記述として、適当でないものはどれか。", "c": ["接着系のあと施工アンカーを積極的に使用する", "アンカーボルトの耐震計算書で特記された耐震強度を満たすことを確認する", "機器に配管の荷重がかからないように設置する", "配管保管時や作業時に水分やゴミが入らないようにする"], "a": 0, "e": "天井吊下げ用アンカーボルトに接着系のあと施工アンカーは使用しません。令和7年度設問1(2)は「使用しない」が適当な記述です。", "p": "p.24 令和7年度 設問1"}, {"id": "s12", "cat": "設備全般", "q": "局部震度法による設備機器に対する地震力について、正しい記述はどれか。", "c": ["下階に比べ上階ほど大きくなり、機器据付け用アンカーボルトの引抜き力も大きくなる", "上階に比べ下階ほど大きくなり、アンカーボルトの引抜き力も下階で大きくなる", "階数に関係なく一定である", "最下階のみ最大となる"], "a": 0, "e": "局部震度法では下階に比べ上階ほど地震力が大きくなり、機器据付け用アンカーボルトの引抜き力も大きくなります。", "p": "p.24 令和7年度 設問1(3)"}, {"id": "s13", "cat": "設備全般", "q": "複式伸縮管継手を使用する場合の施工として正しいものはどれか。", "c": ["当該伸縮管継手の直近で伸縮する配管を固定し、伸縮管継手本体は固定しない", "伸縮管継手本体を強固に固定し、直近の配管は固定しない", "継手本体と直近配管の両方を固定する", "継手本体も直近配管も固定しない"], "a": 0, "e": "複式伸縮管継手を使用する場合は、当該継手の直近で伸縮する配管を固定し、継手本体は固定しません。", "p": "p.24 令和7年度 設問1(4)"}, {"id": "s14", "cat": "設備全般", "q": "横走り配管に取り付ける筒状保温材の合せ目の位置として正しいものはどれか。", "c": ["配管の横側を避け、垂直上下面に位置するようにする", "配管の真横に位置するようにする", "配管の斜め45度上に位置するようにする", "合せ目の位置は特に規定されていない"], "a": 0, "e": "横走り配管に取り付ける筒状保温材の合せ目は、配管の横側を避け、垂直上下面に位置するようにします。", "p": "p.24 令和7年度 設問1(5)"}, {"id": "s15", "cat": "設備全般", "q": "呼び径25以下のステンレス鋼管をベンダー加工する場合の曲げ半径として正しいものはどれか。", "c": ["直径の2倍以上", "直径の1倍以上", "直径の4倍以上", "直径の6倍以上"], "a": 0, "e": "呼び径25以下のステンレス鋼管をベンダー加工する場合の曲げ半径は、直径の2倍以上とします。", "p": "p.24 令和7年度 設問1(1)"}, {"id": "s16", "cat": "設備全般", "q": "塩化ビニルライニング鋼管の切断方法として適当なものはどれか。", "c": ["塩のこ盤や丸のこ切断機を使用する", "ガス切断機で溶断する", "ディスクグラインダーで研削切断する", "金切りばさみで切断する"], "a": 0, "e": "塩化ビニルライニング鋼管の切断には、塩のこ盤や丸のこ切断機を使用します。", "p": "p.191 配管施工に関する共通留意事項"}, {"id": "s17", "cat": "設備全般", "q": "ステンレス鋼管の切断について正しい記述はどれか。", "c": ["炭素鋼用の刃を用いると刃先が鈍り焼付きを起こしやすいので、ステンレス鋼用の刃を用いる", "炭素鋼用の刃を積極的に用いる", "刃は何でもよく、切断後のバリ取りは不要", "切断後は管内面に傷をつけて滑りをよくする"], "a": 0, "e": "炭素鋼用の刃を用いると刃先が鈍り焼付きを起こしやすくなるため、ステンレス鋼用の刃を用います。", "p": "p.191 配管施工に関する共通留意事項"}, {"id": "s18", "cat": "設備全般", "q": "管のねじ加工後の確認方法として正しいものはどれか。", "c": ["テーパーねじ用リングゲージで、管端がゲージの合格範囲内にあることを確認する", "目視のみで確認する", "ノギスでねじ山の高さを測るだけにする", "確認は不要である"], "a": 0, "e": "ねじ加工後は、ねじ径をテーパーねじ用リングゲージで確認し、管端がゲージの合格範囲内にあることを確かめます。", "p": "p.191 配管施工に関する共通留意事項"}, {"id": "s19", "cat": "設備全般", "q": "銅管の切断方法として正しいものはどれか。", "c": ["銅管が変形しないよう専用カッターをゆっくり締め込み、直角に切断する", "ハンマーでたたいて切断する", "高速回転のグラインダーで一気に切断する", "加熱して溶断する"], "a": 0, "e": "銅管の切断は、銅管が変形しないよう専用カッターをゆっくり締め込み、直角に切断します。", "p": "p.191 配管施工に関する共通留意事項"}, {"id": "s20", "cat": "設備全般", "q": "管端のバリ取りについて正しい記述はどれか。", "c": ["管端はゴミが入らないように下に向け、専用リーマ、スクレーパー等で管内面に傷をつけないようにバリをとる", "管端は上に向けてバリをとる", "管内面に傷をつけてバリを落とす", "バリは残したままでよい"], "a": 0, "e": "管端はゴミが入らないように下に向け、専用リーマ、スクレーパー等で管内面に傷をつけないようにバリをとります。", "p": "p.191 配管施工に関する共通留意事項"}, {"id": "s21", "cat": "設備全般", "q": "手動ベンダーによる曲げ加工の方法として正しいものはどれか。", "c": ["ゆっくりと均一の力で曲げる", "すばやく強い力で一気に曲げる", "何度も往復させて曲げる", "加熱してから曲げる"], "a": 0, "e": "手動ベンダーによる曲げ加工では、ゆっくりと均一の力で曲げます。", "p": "p.191 配管施工に関する共通留意事項"}, {"id": "s22", "cat": "設備全般", "q": "機器の据付けに関する記述として、適当でないものはどれか。", "c": ["配管やダクトの荷重を機器本体で受ける構造とする", "アンカーボルトの耐震計算書が特記された耐震強度を満たすことを確認する", "保守点検、修理が容易にできるかを確認する", "基礎図・据付図と照合する"], "a": 0, "e": "機材に配管の荷重がかからないように設置します。荷重を機器本体で受ける構造は適当ではありません。", "p": "p.191 その他の共通事項"}, {"id": "s23", "cat": "設備全般", "q": "製作図の審査で確認する事項として、適当でないものはどれか。", "c": ["製作図の作成範囲や電源等、他工事との取合いは確認しなくてよい", "材質・仕様が標準仕様書等の規定と合致しているか確認する", "保守点検、修理が容易にできるか確認する", "搬入、据付け方法を考慮したか確認する"], "a": 0, "e": "製作図の作成範囲、電源等、他工事との取合いを確認することは重要な審査項目です。", "p": "p.191 製作図の事項"}, {"id": "s24", "cat": "設備全般", "q": "ポンプの製作図で確認する仕様項目として適当なものはどれか。", "c": ["吸込口径、計画水量、揚水量、揚程、押込圧力、電動機、基礎の種別、台数", "ダクトの板厚と呼び番号", "保温材の種類と厚さ", "フランジ押え金具の間隔"], "a": 0, "e": "ポンプの場合は吸込口径、計画水量、揚水量、揚程、押込圧力、電動機、基礎の種別、台数等を確認します。", "p": "p.191 製作図の事項"}, {"id": "s25", "cat": "設備全般", "q": "送風機の製作図で確認する仕様項目として適当なものはどれか。", "c": ["形式、設置形式、呼び番号、風量、静圧、電動機", "吸込口径、押込圧力、基礎の種別", "充填材の材質、散水方法", "コイルの列数とフィン形状"], "a": 0, "e": "送風機の場合は形式、設置形式、呼び番号、風量、静圧、電動機等を確認します。", "p": "p.191 製作図の事項"}, {"id": "s26", "cat": "設備全般", "q": "ダクト施工に関する共通留意事項として、適当でないものはどれか。", "c": ["ダクト内部に水分やゴミが入っても支障はない", "ダクトの板厚は標準仕様書の規定と合致しているか確認する", "搬入・据付け方法を考慮する", "防腐・防食の処理方法を確認する"], "a": 0, "e": "配管・ダクトとも、保管時や作業時に水分やゴミなどの異物が入らないように注意します。", "p": "p.191 ダクト施工に関する共通留意事項"}, {"id": "s27", "cat": "設備全般", "q": "開放式膨張タンクの設置に関する記述として、適当でないものはどれか。", "c": ["膨張管の接続口の直近にメンテナンス用バルブを設ける", "膨張管は系内の圧力変動を吸収できる位置に接続する", "タンクの水位を点検できる位置に設置する", "オーバーフロー管を設ける"], "a": 0, "e": "冷温水配管からの膨張管を開放形膨張タンクに接続する際は、接続口の直近にメンテナンス用バルブを設けてはなりません。", "p": "p.105 その他の留意事項"}, {"id": "s28", "cat": "設備全般", "q": "空気調和機のコイルに冷温水管を接続する方法として正しいものはどれか。", "c": ["コイル下部より入り、コイル上部から出るように接続する", "コイル上部より入り、コイル下部から出るように接続する", "コイルの側面から出入りする", "接続位置は問わない"], "a": 0, "e": "空気調和機のコイルに流入させる冷温水管は、コイル下部より入り、コイル上部から出るように接続します。", "p": "p.105 その他の留意事項"}, {"id": "s29", "cat": "設備全般", "q": "電動三方弁の設置位置として正しいものはどれか。", "c": ["冷温水コイルの返り管側", "冷温水コイルの往き管側", "コイルの直近でない主管", "膨張タンクの直近"], "a": 0, "e": "電動三方弁は冷温水コイルの返り管側に設けます。", "p": "p.105 その他の留意事項"}, {"id": "s30", "cat": "設備全般", "q": "主管から枝管を分岐する場合の施工として推奨されるものはどれか。", "c": ["枝管にエルボを3個以上用いて分岐する", "枝管にエルボを1個だけ用いて分岐する", "分岐部はT字で直角に分岐する", "分岐部を絞って分岐する"], "a": 0, "e": "主管から枝管を分岐する場合は、枝管にエルボを3個以上用いて分岐します。", "p": "p.105 その他の留意事項"}, {"id": "s31", "cat": "設備全般", "q": "直管部分の長い箇所の配管方法として正しいものはどれか。", "c": ["温度変化による伸縮量を算定し、単式又は複式ベローズ型伸縮管継手を設ける", "伸縮量に関係なく直管のままとする", "必ずループ配管とする", "支持点を全て固定する"], "a": 0, "e": "直管部分の長い箇所は、配管の温度変化による伸縮量を算定し、単式又は複式ベローズ型伸縮管継手を設けて配管します。", "p": "p.105 その他の留意事項"}, {"id": "s32", "cat": "設備全般", "q": "横走り管に径の違う管を接続する場合に用いる継手として正しいものはどれか。", "c": ["レデューサ", "エルボ", "チーズ", "キャップ"], "a": 0, "e": "横走り管に径の違う管を接続する場合はレデューサを用い、段差が生じないようにします。", "p": "p.105 その他の留意事項"}, {"id": "s33", "cat": "設備全般", "q": "自動空気抜き弁の設置位置として正しいものはどれか。", "c": ["管内が負圧にならない場所に設ける", "管内が最も負圧になる場所に設ける", "ポンプの吸込み側直近に設ける", "管の最下部に設ける"], "a": 0, "e": "自動空気抜き弁は、管内が負圧にならない場所に設けます。", "p": "p.105 その他の留意事項"}, {"id": "s34", "cat": "設備全般", "q": "横引き配管の勾配の取り方として正しいものはどれか。", "c": ["膨張タンクに向かって上り勾配をつける", "膨張タンクに向かって下り勾配をつける", "勾配は取らない", "いったん下げてから上げる"], "a": 0, "e": "横引き配管は膨張タンクに向かって上り勾配をつけます。また横走り配管は空気抜きが容易に行えるよう、先上がり又は先下がりの適切な勾配を確保します。", "p": "p.105 その他の留意事項"}, {"id": "s35", "cat": "設備全般", "q": "吊りボルトの長さが短い場合の施工として正しいものはどれか。", "c": ["鎖、アイボルト等で吊る", "ボルトを無理に延長する", "支持を省略する", "曲げ応力を吊りボルトに集中させる"], "a": 0, "e": "吊りボルトが短い場合は、鎖、アイボルト等で吊ります。曲げ応力が吊りボルトにかかりすぎないようにします。", "p": "p.105 その他の留意事項"}, {"id": "s36", "cat": "設備全般", "q": "冷温水管を配管用炭素鋼鋼管（白）で施工する場合の耐圧試験について、正しい記述はどれか。", "c": ["試験圧力は最高使用圧力の1.5倍以上とし、水圧試験の後に行う", "試験圧力は最高使用圧力と等しくする", "空気圧試験のみでよい", "試験は保温施工後に行う"], "a": 0, "e": "冷温水管を配管用炭素鋼鋼管（白）で施工する場合、試験圧力は最高使用圧力の1.5倍以上とし、水圧試験の後に行います。", "p": "p.105 その他の留意事項"}, {"id": "s37", "cat": "設備全般", "q": "排水横枝管に8個の大便器が接続されている場合の通気方式として正しいものはどれか。", "c": ["最下流の器具排水管接続直後から通し通気管を取り出し、ループ通気管に接続する", "そのままでよい", "ループ通気管を2本に増やす", "通気管をすべて撤去する"], "a": 0, "e": "排水横枝管に8個の大便器が接続されているので、最下流の器具排水管接続直後から通し通気管を取り出し、ループ通気管に接続します。", "p": "p.40 平成30年度 設問2(2)"}, {"id": "s38", "cat": "設備全般", "q": "送風機の吐出し側にダンパーを設置し、ダンパーを絞って吐出し抵抗を増加させ風量を調整する方法を何というか。", "c": ["吐出しダンパー調整法", "回転数調整法", "吸込みベーン調整法", "スクロールダンパー調整法"], "a": 0, "e": "送風機の吐出し側にダンパーを設置し、ダンパーを絞ることにより吐出し抵抗を増加させ風量を調整する方法が吐出しダンパー調整法です。", "p": "p.46 送風機の風量調整"}, {"id": "s39", "cat": "設備全般", "q": "送風機の回転数を減らしたときの変化として正しいものはどれか。", "c": ["風量が減少し、圧力曲線も下がる", "風量が増加し、圧力曲線も上がる", "風量は変化せず圧力のみ上がる", "風量が減少し、圧力曲線は上がる"], "a": 0, "e": "回転数を減らすと風量が減少し、圧力曲線も下がります。", "p": "p.46 回転数調整法"}, {"id": "s40", "cat": "設備全般", "q": "長方形ダクトのエルボ部分に案内羽根を設ける場合、ダクト幅Wがエルボ内側半径Rより大きいとき、羽根とダクト内側との間隔はどのように決めるか。", "c": ["ダクト幅の1/3Wとする", "ダクト幅の1/2Wとする", "ダクト幅と等しくする", "任意でよい"], "a": 0, "e": "ダクト幅Wがエルボ内側半径Rよりも大きい場合は、羽根とダクト内側との間隔はダクト幅の1/3Wとなります。", "p": "p.71 令和4年度 設問"}, {"id": "k1", "cat": "工程管理", "q": "クリティカルパスの説明として正しいものはどれか。", "c": ["工事開始から終了までの経路のうち、最も長い日数を要する経路", "最も短い日数で終わる経路", "作業数が最も多い経路", "ダミーを最も多く含む経路"], "a": 0, "e": "クリティカルパスは工事開始から終了までの各作業のルートのうち、最も長い日数を要するルートです。この経路上の作業に遅延が発生すると全体の工期に影響するため、最重点管理を必要とします。", "p": "p.89 基本用語"}, {"id": "k2", "cat": "工程管理", "q": "ネットワーク工程表の「ダミー」について正しいものはどれか。", "c": ["架空の作業で、破線の矢線で表示し、日数は0日と数える", "実在の作業で、実線の矢線で表示し、日数は1日と数える", "作業の結合点を表す丸印のこと", "作業に必要な時間（日数）のこと"], "a": 0, "e": "ダミーは架空の作業を意味し、破線の矢線で表示して作業の相互関係を結びつけるために用います。日数は0日と数えます。", "p": "p.89 基本用語"}, {"id": "k3", "cat": "工程管理", "q": "最早開始時刻（EST）の求め方として正しいものはどれか。", "c": ["始点から足し算で、先行作業のESTに所要日数を加えた値のうち最も大きい値を用いる", "終点から引き算で、後続作業のLFTから所要日数を引いた値のうち最も小さい値を用いる", "先行作業のESTから所要日数を引いた値のうち最も小さい値を用いる", "後続作業のESTに所要日数を加えた値のうち最も大きい値を用いる"], "a": 0, "e": "ESTは一般に○で表し、始点から足し算で計算します。複数の先行作業がある場合は、それぞれのESTに所要日数を加えた値のうち最も大きい値を用います。", "p": "p.90 最早開始時刻（EST）"}, {"id": "k4", "cat": "工程管理", "q": "最遅完了時刻（LFT）の求め方として正しいものはどれか。", "c": ["終点から引き算で、後続作業のLFTから所要日数を引いた値のうち最も小さい値を用いる", "始点から足し算で、先行作業のESTに所要日数を加えた値のうち最も大きい値を用いる", "後続作業のLFTから所要日数を引いた値のうち最も大きい値を用いる", "先行作業のESTから所要日数を引いた値のうち最も小さい値を用いる"], "a": 0, "e": "LFTは一般に□で表し、終点から引き算で計算します。複数の後続作業がある場合は、それぞれのLFTから所要日数を引いた値のうち最も小さい値を用います。", "p": "p.90 最遅完了時刻（LFT）"}, {"id": "k5", "cat": "工程管理", "q": "トータルフロート（TF）の計算式として正しいものはどれか。", "c": ["後続作業のLFT −（先行作業のEST＋作業の所要日数）", "後続作業のEST −（先行作業のEST＋作業の所要日数）", "後続作業のLFT −（先行作業のLFT＋作業の所要日数）", "先行作業のEST −（後続作業のLFT＋作業の所要日数）"], "a": 0, "e": "TF＝後続作業のLFT−（先行作業のEST＋作業の所要日数）。全体工期に影響を与えない余裕時間です。", "p": "p.90 トータルフロート"}, {"id": "k6", "cat": "工程管理", "q": "フリーフロート（FF）の計算式として正しいものはどれか。", "c": ["後続作業のEST −（先行作業のEST＋作業の所要日数）", "後続作業のLFT −（先行作業のEST＋作業の所要日数）", "後続作業のLFT −（先行作業のLFT＋作業の所要日数）", "後続作業のEST −（先行作業のLFT＋作業の所要日数）"], "a": 0, "e": "FF＝後続作業のEST−（先行作業のEST＋作業の所要日数）。先行作業の中で自由に使っても後続作業や全体工期に影響を及ぼさない作業時間です。", "p": "p.90 フリーフロート"}, {"id": "k7", "cat": "工程管理", "q": "インターフェアリングフロート（IF）の計算式として正しいものはどれか。", "c": ["IF＝TF−FF", "IF＝TF＋FF", "IF＝FF−TF", "IF＝TF×FF"], "a": 0, "e": "IF＝TF−FF。全体の工期には影響を与えないが、後続作業の最早開始時刻に影響を及ぼす余裕時間です。", "p": "p.90 基本用語"}, {"id": "k8", "cat": "工程管理", "q": "「リミットパス」の説明として正しいものはどれか。", "c": ["クリティカルパスに次ぐ重要な経路で、工期を短縮した場合にクリティカルパスになりやすい経路", "クリティカルパスより長い経路", "ダミーだけで構成された経路", "作業日数が最も短い経路"], "a": 0, "e": "リミットパスはクリティカルパスに次ぐ重要な経路で、工事の日程を短縮した場合、クリティカルパスになりやすい経路です。", "p": "p.90 基本用語"}, {"id": "k9", "cat": "工程管理", "q": "「フォローアップ」の説明として正しいものはどれか。", "c": ["工期の途中で工程計画をチェックし、現実の推移を入れて調整すること", "工事完了後に工程表を整理すること", "作業日数を当初から短縮して計画すること", "人員を平準化するために山積み図を作ること"], "a": 0, "e": "フォローアップとは、工期の途中で工程計画をチェックし、現実の推移を入れて調整することをいいます。", "p": "p.90 基本用語"}, {"id": "k10", "cat": "工程管理", "q": "クリティカルパス上の作業におけるトータルフロート（TF）とフリーフロート（FF）の値はどうなるか。", "c": ["TFとFFがともに0になる", "TFが0、FFが最大になる", "TFが最大、FFが0になる", "TFとFFがともに最大になる"], "a": 0, "e": "クリティカルパスはフロート（余裕日数）が0の経路ともいえ、TFとFFがともに0になります。", "p": "p.91 クリティカルパスを求める"}, {"id": "k11", "cat": "工程管理", "q": "ネットワーク工程表の基本ルールとして、適当でないものはどれか。", "c": ["1つの結合点から次の結合点に入る矢印は何本あってもよい", "イベント番号は矢印の方向に従い順次大きくなるよう表記する", "イベント番号は同じ番号が2つ以上あってはならない", "サイクル（循環）があってはならない"], "a": 0, "e": "1つの結合点から次の結合点に入る矢印は1本とします。イベント番号は矢印方向に順次大きく、重複不可、サイクル禁止です。", "p": "p.89 基本ルール"}, {"id": "k12", "cat": "工程管理", "q": "各結合点における作業開始の条件として正しいものはどれか。", "c": ["結合点に入ってくる矢印の作業がすべて完了した後でなければ次の作業は開始できない", "結合点に入ってくる矢印のうち1つが完了すれば次の作業を開始できる", "最も早く完了した作業の完了時点で次の作業を開始できる", "結合点の作業はすべて同時に開始する"], "a": 0, "e": "結合点に入ってくる矢印の作業がすべて完了した後でなければ、次の作業は開始できません。", "p": "p.89 基本ルール"}, {"id": "k13", "cat": "工程管理", "q": "「山崩し図」を作成する目的として正しいものはどれか。", "c": ["人員や必要機材等の平準化を図るため", "作業日数を最も短くするため", "クリティカルパスを確定するため", "工事費を算出するため"], "a": 0, "e": "山積み図・山崩し図は、人員や必要機材等の平準化を図るため、各作業について日々の積み重ねを改善し問題発見のために作成します。", "p": "p.112 山積み・山崩し"}, {"id": "k14", "cat": "工程管理", "q": "山崩しを行う際の作業ブロックの移動範囲として正しいものはどれか。", "c": ["各作業の最早開始時刻と最遅完了時刻の範囲内", "各作業の最遅開始時刻より後", "クリティカルパス上の作業のみ自由に移動できる", "移動範囲に制限はない"], "a": 0, "e": "山崩しは、各作業の最早開始時刻と最遅完了時刻の範囲で作業ブロックを移動させ、作業員数が最少となるように作成します。クリティカルパスは移動させることはできません。", "p": "p.112 山崩しの考え方"}, {"id": "k15", "cat": "工程管理", "q": "工期短縮の検討で、短縮を考慮する必要がある作業を特定する方法として正しいものはどれか。", "c": ["最終イベントの最遅完了時刻を当初の工期として再計算し、トータルフロートがマイナスとなる作業を特定する", "最早開始時刻が最も早い作業を特定する", "フリーフロートが最大となる作業を特定する", "作業日数が最も長い作業を特定する"], "a": 0, "e": "最終イベントの最遅完了時刻を指定された工期として各イベントのLFTを再計算し、トータルフロートがマイナスとなる作業が短縮を考慮する必要のあるルートになります。", "p": "p.91 工期短縮"}, {"id": "k16", "cat": "工程管理", "q": "タイムスケール表示形式の工程表で、フリーフロートを表す線として正しいものはどれか。", "c": ["波線", "実線", "破線", "一点鎖線"], "a": 0, "e": "タイムスケール表示形式では、アクティビティとダミーは実線と破線で記入し、フリーフロートは波線で記入します。クリティカルパスは太線で記入します。", "p": "p.124 タイムスケール表示形式の作成手順"}, {"id": "k17", "cat": "工程管理", "q": "ネットワーク工程表の種類について正しい記述はどれか。", "c": ["作業内容を矢印で表示するアロー形と、丸で表示するテーブル形に分けられる", "アロー形のみが存在する", "テーブル形のみが存在する", "バーチャート形とアロー形に分けられる"], "a": 0, "e": "ネットワーク工程表には、作業内容を矢印で表示するアロー形と、丸で表示するテーブル形に分けられます。第二次検定ではアロー形が出題されます。", "p": "p.89 ネットワーク工程表の表示方法"}, {"id": "k18", "cat": "工程管理", "q": "第二次検定の工程管理に関する記述として、適当でないものはどれか。", "c": ["ネットワーク工程表を作成する問題は出題率が高く、必ず採点対象となる", "クリティカルパスを求める問題はほぼ毎年出題されている", "工程表に基づいた問題以外に、工程管理の知識を問う問題も出題されることがある", "山積み・山崩しの問題は令和元年度を最後に出題されていない"], "a": 0, "e": "ネットワーク工程表を作成する問題は出題率が低く、採点対象外となる可能性が高いとされています。作図は採点対象外となる可能性が高いという記述もあります。", "p": "p.88 工程管理の出題傾向"}, {"id": "k19", "cat": "工程管理", "q": "令和7年度の工程管理の設問5で問われた内容はどれか。", "c": ["クリティカルパスではないパスを短縮する必要が生じたとき、そのパスを何と呼ぶか", "クリティカルパスの所要日数", "ESTによる山積み図の作成", "フリーフロートの説明"], "a": 0, "e": "設問5では、全体工期を3日短縮するため作業を短縮した場合に、クリティカルパスではないパスを短縮する必要が生じるが、そのパスを何と呼ぶか（＝リミットパス）が問われました。", "p": "p.86 令和7年度 問題2"}, {"id": "k20", "cat": "工程管理", "q": "令和7年度の工程管理の問題構成として正しいものはどれか。", "c": ["設問1〜5のうち、設問1〜4は示されたネットワーク工程表に基づいた設問だった", "設問1〜5のすべてが独立した知識問題だった", "設問は3問のみで、すべて計算問題だった", "設問1は山積み図の作成だった"], "a": 0, "e": "令和7年度は設問1〜4で、示されたネットワーク工程表に基づいた設問が出題されました。設問5のように、工程管理に関する知識についても問われることがあります。", "p": "p.86 令和7年度 問題2"}, {"id": "k21", "cat": "工程管理", "q": "令和元年度の工程管理の問題で、設問1・設問2として問われた内容はどれか。", "c": ["作業内容の左上欄への最早開始時刻（EST）の記入と、右上欄への最遅開始時刻（LST）の記入", "クリティカルパスのみの記入", "山崩し後の作業員数のみの記入", "出来高（%）のみの計算"], "a": 0, "e": "令和元年度は設問1で作業内容A〜Jの左上〔 〕内に最早開始時刻（EST）を、設問2で右上（ ）内に最遅開始時刻（LST）を記入させる問題でした。", "p": "p.109 令和元年度 問題4"}, {"id": "k22", "cat": "工程管理", "q": "「アクティビティ（作業名）」の説明として正しいものはどれか。", "c": ["作業の流れを示す矢線のことで、矢線の尾が作業の開始、矢の頭が作業の完了を表す", "作業の始点・終点を示す丸印のこと", "作業に必要な時間（日数）のこと", "架空の作業を意味する破線のこと"], "a": 0, "e": "アクティビティは作業の流れを示す矢線で、矢線の尾が作業の開始、矢の頭が作業の完了を表します。なお、矢線の長さと作業日数に関わりはありません。", "p": "p.89 基本用語"}, {"id": "k23", "cat": "工程管理", "q": "「イベント」の説明として正しいものはどれか。", "c": ["作業の始点・終点、または結合点を示す丸印（○）のこと", "作業内容を示す矢線のこと", "作業に必要な日数のこと", "余裕時間のこと"], "a": 0, "e": "イベントは作業の始点・終点、または結合点を示す丸印（○）のことで、丸印の中にはイベント番号（正整数や記号）を付けます。", "p": "p.89 基本用語"}, {"id": "k24", "cat": "工程管理", "q": "令和2年度の工程管理の問題で、作業Cの出来高（%）を答える際の前提として正しいものはどれか。", "c": ["作業Cの出来高は、作業日数内において均等とする", "作業Cの出来高は、前半に集中するものとする", "出来高は作業員数に比例するものとする", "出来高の計算は不要である"], "a": 0, "e": "「ただし、作業Cの出来高は、作業日数内において均等とする」という条件が付されていました。最遅開始時刻と作業日数から、経過日数分の出来高を計算します。", "p": "p.125 令和2年度 問題4"}, {"id": "n1", "cat": "安全管理", "q": "事業者は、高さが何メートル以上の箇所で作業を行うとき、当該作業を安全に行うため必要な措置を講じなければならないか。", "c": ["2メートル", "1.5メートル", "3メートル", "5メートル"], "a": 0, "e": "高さが2メートル以上の箇所で作業を行うときは、当該作業を安全に行うため必要な措置を講じなければなりません。", "p": "p.83 令和7年度 問題3"}, {"id": "n2", "cat": "安全管理", "q": "高さ2メートル以上の作業床の端・開口部等で、囲い等を設けることが著しく困難なとき、又は作業の必要上臨時に囲い等を取りはずすときの措置として正しいものはどれか。", "c": ["幅木を張り、労働者に要求性能墜落制止用器具を使用させる等の措置を講じる", "何もせず作業を中止する", "手すりの高さを低くして作業する", "墜落のおそれがないとみなして作業する"], "a": 0, "e": "囲い等を設けることができない場合は、幅木を張り、労働者に要求性能墜落制止用器具を使用させる等、墜落による労働者の危険を防止するための措置を講じなければなりません。", "p": "p.83 令和7年度 問題3"}, {"id": "n3", "cat": "安全管理", "q": "要求性能墜落制止用器具等を使用させるとき、事業者が行わなければならないこととして正しいものはどれか。", "c": ["器具等及びその取付け設備等の異常の有無について、随時点検する", "年に1回だけ点検する", "異常の有無の点検は労働者本人の任意とする", "点検は使用後にまとめて行う"], "a": 0, "e": "要求性能墜落制止用器具等を使用させるときは、当該器具等及びその取付け設備等の異常の有無について、随時点検しなければなりません。", "p": "p.84 令和7年度 問題3(4)"}, {"id": "n4", "cat": "安全管理", "q": "墜落制止用器具のうち、6.75メートルを超える高さの箇所で使用するものは、どの型でなければならないか。", "c": ["フルハーネス型", "胴ベルト型（一本つり）", "腰ベルト型", "安全帯型"], "a": 0, "e": "墜落制止用器具は6.75mを超える高さの箇所で使用する場合、フルハーネス型のものでなければなりません。", "p": "p.87 令和4年度 問題5"}, {"id": "n5", "cat": "安全管理", "q": "建設工事の架設通路に設ける手すり等及び中桟等（幅木等）の高さとして正しいものはどれか。", "c": ["手すり等85cm以上、中桟等35cm以上50cm以下", "手すり等75cm以上、中桟等20cm以上30cm以下", "手すり等90cm以上、中桟等50cm以上60cm以下", "手すり等85cm以上、中桟等15cm以上25cm以下"], "a": 0, "e": "架設通路の墜落の危険のある箇所には、原則として高さ85cm以上の手すり等及び高さ35cm以上50cm以下の中桟等を設けなければなりません。", "p": "p.87 令和3年度 問題5"}, {"id": "n6", "cat": "安全管理", "q": "建設工事の架設通路に使用する高さ8メートル以上の登り桟橋には、何メートル以内ごとに踊場を設けなければならないか。", "c": ["7メートル", "5メートル", "8メートル", "10メートル"], "a": 0, "e": "高さ8m以上の登り桟橋には、7m以内ごとに踊場を設けなければなりません。", "p": "p.87 令和3年度 問題5"}, {"id": "n7", "cat": "安全管理", "q": "総括安全衛生管理者を選任しなければならない事業場の規模はどれか。", "c": ["常時100人以上の労働者を使用する事業場", "常時50人以上の労働者を使用する事業場", "常時30人以上の労働者を使用する事業場", "常時10人以上の労働者を使用する事業場"], "a": 0, "e": "事業者は常時100人以上の労働者を使用する事業場ごとに総括安全衛生管理者を選任し、安全管理者・衛生管理者等の指揮をさせなければなりません。", "p": "p.86 令和5年度 問題5"}, {"id": "n8", "cat": "安全管理", "q": "安全管理者、衛生管理者、産業医を選任しなければならない事業場の規模はどれか。", "c": ["常時50人以上の労働者を使用する事業場", "常時100人以上の労働者を使用する事業場", "常時30人以上の労働者を使用する事業場", "常時10人以上の労働者を使用する事業場"], "a": 0, "e": "事業者は常時50人以上の労働者を使用する事業場ごとに、安全管理者、衛生管理者、産業医を選任しなければなりません。", "p": "p.86 令和5年度 問題5"}, {"id": "n9", "cat": "安全管理", "q": "衛生管理者が作業場等を巡視しなければならない頻度として正しいものはどれか。", "c": ["少なくとも毎週1回", "少なくとも毎月1回", "少なくとも毎日1回", "少なくとも3か月に1回"], "a": 0, "e": "衛生管理者は少なくとも毎週1回、作業場等を巡視しなければなりません。", "p": "p.86 令和5年度 問題5"}, {"id": "n10", "cat": "安全管理", "q": "統括安全衛生責任者を選任しなければならないのはどのような場合か。", "c": ["特定元方事業者で、関係請負人の労働者を含めた労働者の数が常時50人以上の場合", "特定元方事業者で、自社の労働者が常時100人以上の場合", "すべての元方事業者", "関係請負人のみの労働者が常時10人以上の場合"], "a": 0, "e": "特定元方事業者は、関係請負人の労働者を含めた労働者の数が常時50人以上（50人未満のときを除く）の場合、統括安全衛生責任者を選任しなければなりません。", "p": "p.86 令和5年度 問題5"}, {"id": "n11", "cat": "安全管理", "q": "移動式クレーンを用いて作業を行うとき、事業者が講じなければならない措置として正しいものはどれか。", "c": ["運転者及び玉掛けをする者が当該移動式クレーンの定格荷重を常時知ることができるよう、表示その他の措置を講じる", "運転者のみが定格荷重を知ることができればよい", "玉掛けをする者だけに定格荷重を周知する", "定格荷重は作業終了後に確認すればよい"], "a": 0, "e": "移動式クレーンを用いて作業を行うときは、運転者及び玉掛けをする者が当該移動式クレーンの定格荷重を常時知ることができるよう、表示その他の措置を講じなければなりません。", "p": "p.88 令和2年度 問題5"}, {"id": "n12", "cat": "安全管理", "q": "移動式クレーンの定期自主検査の頻度として正しいものはどれか。", "c": ["原則として1月以内ごとに1回", "原則として1年以内ごとに1回", "原則として6か月以内ごとに1回", "原則として1週間以内ごとに1回"], "a": 0, "e": "移動式クレーンについては、原則として1月以内ごとに1回、定期に自主検査を行わなければなりません。", "p": "p.89 令和2年度 問題5"}, {"id": "n13", "cat": "安全管理", "q": "局所排気装置、プッシュブル型換気装置、除じん装置について、石綿作業主任者に点検させる期間として正しいものはどれか。", "c": ["6か月を超えない期間ごと", "1年を超えない期間ごと", "1か月を超えない期間ごと", "3年を超えない期間ごと"], "a": 0, "e": "局所排気装置等については、6か月を超えない期間ごとに点検させなければなりません。なお、定期の自主検査は原則として1年以内ごとに1回です。", "p": "p.84・p.87 令和6年度／令和3年度 問題"}, {"id": "n14", "cat": "安全管理", "q": "石綿等を取り扱う作業に常時従事する労働者について、作業の概要・従事期間等を記録する期間として正しいものはどれか。", "c": ["1月を超えない期間ごとに記録する", "6月を超えない期間ごとに記録する", "1年を超えない期間ごとに記録する", "3月を超えない期間ごとに記録する"], "a": 0, "e": "石綿等を取り扱う作業に常時従事する労働者について、1月を超えない期間ごとに、従事した作業の概要・期間等を記録します（記録は長期保存）。", "p": "p.88 令和2年度 問題5"}, {"id": "n15", "cat": "安全管理", "q": "つり上げ荷重5トン以上のクレーン（卓上形等を除く）の運転業務に就くことができる者として、正しいものはどれか。", "c": ["都道府県労働局長の免許を受けた者、又は登録教習機関の技能講習を修了した者等", "誰でも就くことができる", "玉掛け技能講習のみ修了した者", "小型移動式クレーン運転技能講習のみ修了した者"], "a": 0, "e": "つり上げ荷重5t以上のクレーン（卓上形等を除く）の運転は、都道府県労働局長の免許を受けた者、都道府県労働局長の登録を受けた者が行う技能講習を修了した者、クレーン・デリック運転士免許を受けた者等でなければ就けません。", "p": "p.78 就業制限業務"}, {"id": "n16", "cat": "安全管理", "q": "就業制限業務の免許・技能講習の組合せとして正しいものはどれか。", "c": ["つり上げ荷重1トン以上5トン未満の小型移動式クレーン運転業務＝技能講習", "つり上げ荷重1トン以上5トン未満の小型移動式クレーン運転業務＝免許", "つり上げ荷重1トン以上の玉掛け業務＝免許", "つり上げ荷重5トン以上の移動式クレーン運転業務＝技能講習のみ"], "a": 0, "e": "つり上げ荷重1トン以上5トン未満の小型移動式クレーン運転業務（道路上を走行させる運転は除く）は技能講習、1トン以上の玉掛け業務も技能講習、5トン以上の移動式クレーン運転業務は免許、8トン以上のクレーン・デリック運転は免許です。", "p": "p.78 就業制限業務"}, {"id": "n17", "cat": "安全管理", "q": "足場の組立てに係る業務（地上又は堅固な床上における補助作業を除く）に労働者を就かせるとき、事業者が行わなければならないことはどれか。", "c": ["当該業務に関する安全のための特別の教育", "玉掛け技能講習の受講", "クレーン・デリック運転士免許の取得", "衛生管理者の選任"], "a": 0, "e": "足場の組立て等の業務に労働者を就かせるときは、当該業務に関する安全のための特別の教育を行わなければなりません。", "p": "p.89 令和元年度 問題5"}, {"id": "n18", "cat": "安全管理", "q": "熱中症予防に用いられるWBGT（暑さ指数）の単位として正しいものはどれか。", "c": ["℃（摂氏度）", "%（パーセント）", "hPa（ヘクトパスカル）", "m/s（メートル毎秒）"], "a": 0, "e": "WBGT（暑さ指数）は℃で表され、気温・湿度・輻射熱を取り入れた指標です。", "p": "p.89 令和2年度 問題5"}, {"id": "n19", "cat": "安全管理", "q": "職長等の教育の内容として、適当でないものはどれか。", "c": ["災害発生後の補償金額の算定方法に関すること", "作業方法の決定及び労働者の配置に関すること", "労働者に対する指導又は監督の方法に関すること", "危険性又は有害性等の調査及びその結果に基づき講ずる措置に関すること"], "a": 0, "e": "職長等の教育は、作業方法の決定及び労働者の配置、指導又は監督の方法、危険性又は有害性等の調査及びその結果に基づく措置、異常時等における措置、その他現場監督者として行うべき労働災害防止活動に関することです。", "p": "p.78 職長等の教育"}, {"id": "n20", "cat": "安全管理", "q": "石綿等の粉じんが発散する屋内作業場について、事業者が設けなければならない設備として正しいものはどれか。", "c": ["密閉設備、局所排気装置又はプッシュブル型換気装置", "送風機のみ", "自然換気口のみ", "空気清浄機のみ"], "a": 0, "e": "石綿等の粉じんが発散する屋内作業場については、原則として、当該粉じんの発散を密閉する設備、局所排気装置又はプッシュブル型換気装置を設けなければなりません。", "p": "p.84 令和6年度 問題3"}, {"id": "n21", "cat": "安全管理", "q": "クレーン等の運転業務に従事するとき、携帯していなければならないものはどれか。", "c": ["免許証その他その資格を証する書面", "健康保険証", "作業日報", "玉掛け用ワイヤロープの点検表"], "a": 0, "e": "当該業務につくことができる者は、当該業務に従事するときは、これに係る免許証その他その資格を証する書面を携帯していなければなりません。", "p": "p.78 就業制限業務"}, {"id": "ac1", "cat": "空調設備", "q": "機械室の水管を保温する場合の施工順序として正しいものはどれか。", "c": ["保温筒→ポリエチレンフィルム→原紙→アルミガラスクロス", "アルミガラスクロス→保温筒→原紙→ポリエチレンフィルム", "原紙→アルミガラスクロス→保温筒→ポリエチレンフィルム", "ポリエチレンフィルム→アルミガラスクロス→保温筒→原紙"], "a": 0, "e": "機械室の水管を保温する場合の施工順序は、保温筒→ポリエチレンフィルム→原紙→アルミガラスクロスです（令和7年度の解答例）。", "p": "p.114 令和7年度 問題4 解答例"}, {"id": "ac2", "cat": "空調設備", "q": "空気調和機のドレン排水管の排水勾配として正しいものはどれか。", "c": ["1/100以上", "1/300以上", "1/50以下", "勾配は不要"], "a": 0, "e": "ドレン排水管の排水勾配は1/100以上とし、勾配が逆にならないようにします。", "p": "p.199 空気調和機の据付け"}, {"id": "ac3", "cat": "空調設備", "q": "空気調和機のドレンパンからの排水管に設けるトラップの封水深の決め方として正しいものはどれか。", "c": ["送風機の負圧に相当するトラップの深さ（封水深）とする", "一律に100mmとする", "ドレンパンの深さと同じとする", "封水は設けない"], "a": 0, "e": "ドレンパンからの排水管には封水を有するトラップを設け、送風機の負圧に相当するトラップの深さ（封水深）とします。", "p": "p.199 配管工事"}, {"id": "ac4", "cat": "空調設備", "q": "Vベルトの張り具合の確認方法として正しいものはどれか。", "c": ["指で押したときに適当にたわんだ状態（ベルトの厚さ程度たわむ）であることを確認する", "まったくたわまない程度に張る", "大きくたるんでいても支障ない", "目視のみで確認する"], "a": 0, "e": "Vベルトの張りが強すぎると軸受の異常発熱の原因になるため、指で押したときに適当にたわんだ状態（ベルトの厚さ程度たわむ）であることを確認します。", "p": "p.201 送風機の試運転調整"}, {"id": "ac5", "cat": "空調設備", "q": "新しいVベルトを据え付けた後の取扱いとして正しいものはどれか。", "c": ["伸びが生じやすいので、100時間程度運転してから再度張り具合の調整を行う", "交換後は再調整してはならない", "運転前に必ず切断して長さを合わせる", "500時間運転するまで点検しない"], "a": 0, "e": "新しいVベルトは伸びが生じやすいので、100時間程度運転してから再度ベルトの張り具合の調整を行います。", "p": "p.199 試運転時"}, {"id": "ac6", "cat": "空調設備", "q": "送風機の試運転で回転方向を確認する方法として正しいものはどれか。", "c": ["吐出しダンパーを全閉にして、手元スイッチで瞬時運転し回転方向を確認する", "ダンパー全開で長時間運転してから確認する", "Vベルトを外して確認する", "回転方向の確認は不要である"], "a": 0, "e": "吐出しダンパーを全閉にして手元スイッチで瞬時運転し、回転方向を確認します。逆方向の場合は結線を入れかえます。", "p": "p.201 送風機の試運転調整"}, {"id": "ac7", "cat": "空調設備", "q": "空調用冷却塔の排水方法として正しいものはどれか。", "c": ["排水口空間または排水口開放による間接排水とする", "直接排水とする", "排水管を密閉接続する", "排水は行わない"], "a": 0, "e": "空調用の冷却塔の排水は、排水口空間または排水口開放による間接排水とします。", "p": "p.204 冷却塔"}, {"id": "ac8", "cat": "空調設備", "q": "冷却塔等を原因とする騒音の測定場所として正しいものはどれか。", "c": ["冷却塔から最も近い敷地境界で行う", "冷却塔の直近1mで行う", "建物の屋上中央で行う", "機械室内で行う"], "a": 0, "e": "冷却塔等を原因とする騒音の測定は、冷却塔から最も近い敷地境界で行います。", "p": "p.204 冷却塔"}, {"id": "ac9", "cat": "空調設備", "q": "冷却塔のファンの制御方法として、本書に示されているものはどれか。", "c": ["冷却水の温度により二位置制御する", "外気温度により比例制御する", "風量によりインバータ制御する", "常時連続運転とする"], "a": 0, "e": "冷却塔のファンは冷却水の温度により二位置制御します。", "p": "p.204 冷却塔"}, {"id": "ac10", "cat": "空調設備", "q": "建築物に設けるガスを使用するボイラーの煙突の地角面からの高さとして、原則とされているものはどれか。", "c": ["9m以上", "5m以上", "12m以上", "3m以上"], "a": 0, "e": "建築物に設けるボイラーの煙突の地角面からの高さは、ガスを使用するボイラーにあっては原則として9m以上としなければなりません。", "p": "p.206 ボイラーの据付"}, {"id": "ac11", "cat": "空調設備", "q": "ボイラー側面と壁・配管等の構造物との距離、およびボイラー最上部の配管その他上部にある構造物との距離として正しいものはどれか。", "c": ["側面は0.45m以上、上部は1.2m以上", "側面は1.2m以上、上部は0.45m以上", "側面は0.2m以上、上部は0.6m以上", "側面は2m以上、上部は3m以上"], "a": 0, "e": "ボイラー側面と壁・配管等の構造物との距離は0.45m以上、ボイラー最上部の配管その他上部にある構造物との距離は1.2m以上としなければなりません。", "p": "p.206 ボイラーの据付"}, {"id": "ac12", "cat": "空調設備", "q": "小型温水ボイラーをボイラー室内に設置する場合、ボイラー側面からボイラー室の壁面までの距離として正しいものはどれか。", "c": ["450mm以上", "150mm以上", "1,200mm以上", "2,000mm以上"], "a": 0, "e": "小型温水ボイラーをボイラー室内に設置する場合は、ボイラー側面からボイラー室の壁面までの距離は450mm以上とします。", "p": "p.206 ボイラーの据付"}, {"id": "ac13", "cat": "空調設備", "q": "ボイラー室内に燃料タンクを貯蔵する場合、液体燃料のタンクからボイラー側面（外側）までの距離として、原則とされているものはどれか。", "c": ["2m以上", "0.45m以上", "1.2m以上", "5m以上"], "a": 0, "e": "ボイラー室内の燃料タンクを貯蔵する場合、当該燃料タンクからボイラー側面（外側）までの距離は、原則として液体燃料では2m以上、固体燃料では1.2m以上とします。", "p": "p.206 ボイラーの据付"}, {"id": "ac14", "cat": "空調設備", "q": "吸収冷温水機の据付けで確保すべきスペースとして正しいものはどれか。", "c": ["凝縮器のチューブ引き出しスペースとして左右いずれかの方向に有効な空間を確保する", "蒸発器のチューブ引き出しスペースを上下方向に確保する", "前後に0.45mの空間のみを確保する", "スペースの確保は不要である"], "a": 0, "e": "凝縮器のチューブ引き出しスペースとして、左右いずれかの方向に有効な空間を確保します。", "p": "p.204・p.116 吸収冷温水機"}, {"id": "ac15", "cat": "空調設備", "q": "冷媒配管の曲げ加工について正しいものはどれか。", "c": ["手曲げではなくペンダーを使用し、曲げ半径は管径の4倍以上とする", "手曲げで行い、曲げ半径は管径の2倍とする", "ペンダーを使用し、曲げ半径は管径の1.5倍とする", "曲げ加工は行わずすべて継手で接続する"], "a": 0, "e": "冷媒配管の曲げ加工は手曲げではなくペンダーを使用し、曲げ半径は管径の4倍以上とします。", "p": "p.209 冷媒配管"}, {"id": "ac16", "cat": "空調設備", "q": "冷媒配管の気密試験の方法として正しいものはどれか。", "c": ["窒素ガス、炭酸ガスなどを用いて試験圧力まで加圧する", "水を満たして水圧試験を行う", "酸素ガスを用いて加圧する", "真空ポンプのみで確認する"], "a": 0, "e": "配管接続後、気密試験として窒素ガス、炭酸ガスなどを用いて試験圧力まで加圧します。", "p": "p.121 令和元年度 問題2 解答例"}, {"id": "ac17", "cat": "空調設備", "q": "ダクト内風量の測定位置として正しいものはどれか。", "c": ["偏流の起こらない直管部分で行う", "エルボの直後で行う", "分岐部の直近で行う", "ダクトの末端で行う"], "a": 0, "e": "ダクト内風量の測定位置は、偏流の起こらない直管部分で行います。", "p": "p.198 風量測定・調整"}, {"id": "ac18", "cat": "空調設備", "q": "風量調整の手順として正しいものはどれか。", "c": ["吹出口・吸込口のシャッター、分岐部などの風量調整ダンパーを全開にし、風量の多い箇所を絞って調整する", "最初からダンパーを全閉にして調整する", "風量の少ない箇所をさらに絞る", "ダンパーは調整せず送風機の回転数のみで調整する"], "a": 0, "e": "ダクト系の吹出口・吸込口のシャッター、分岐部などの風量調整ダンパーを全開にし、吹出口・吸込口の風量を確認して、風量の多い箇所を絞り調整し、少ない部分の風量を増加させて全体のバランスを整えます。", "p": "p.198 風量測定・調整"}, {"id": "ac19", "cat": "空調設備", "q": "共板フランジ工法のフランジ部において、フランジ押え金具の取り付け間隔Aと、ダクト端部からフランジ押え金具までの間隔Bの上限として正しいものはどれか。", "c": ["Aは200mm以内、Bは150mm以内", "Aは150mm以内、Bは200mm以内", "Aは300mm以内、Bは300mm以内", "Aは100mm以内、Bは100mm以内"], "a": 0, "e": "共板フランジ工法は気密性を確保するため、Bの間隔は150mm以内、Aの間隔は200mm以内とします。", "p": "p.76 平成30年度・令和元年度 設問2"}, {"id": "ac20", "cat": "空調設備", "q": "横走り主ダクトに地震動により脱落などを起こさないように施す振れ止め支持の間隔として正しいものはどれか。", "c": ["12mごと", "3mごと", "5mごと", "20mごと"], "a": 0, "e": "横走り主ダクトには、地震動により脱落などを起こさないよう、12mごとに振れ止め支持を施します。", "p": "p.72 令和2年度 問題1 解答例"}, {"id": "ac21", "cat": "空調設備", "q": "記述式解答の書き方として、本書で示されている留意点はどれか。", "c": ["各項目の記述は、解答欄の9割以上が埋まるよう心掛ける", "白紙部分を多く残して読みやすくする", "数値や具体的な工法は書かず抽象的に書く", "略字・草字を使って早く書く"], "a": 0, "e": "解答欄の枠は限られていますが問われていることにすべて解答し、空白が多くてもよくないので各項目の記述は解答欄の9割以上が埋まるよう心掛けます。数値等を多く入れることも重要です。", "p": "p.192 記述に関する留意事項"}, {"id": "ac22", "cat": "空調設備", "q": "記述式解答で避けるべき書き方として、本書で示されているものはどれか。", "c": ["その現場でしか通用しない用語を使う", "専門用語を正しく使う", "漢字を忘れた場合はひらがなで書く", "誤字・脱字を読み直してチェックする"], "a": 0, "e": "その現場でしか通用しない用語は避け、誰が読んでも内容が正確に伝わる文章を心掛けます。漢字を忘れた場合はひらがなで書き、誤字・脱字は読み直してチェックします。", "p": "p.192 記述に関する留意事項"}, {"id": "ac23", "cat": "空調設備", "q": "総合的な試運転調整の説明として正しいものはどれか。", "c": ["主要機器単体の試運転調整が完了した時点で、設備全体を稼動状態におき、設計図書等の数値と照合しながら機器相互間の関連を検討する", "機器単体の試運転のみを指す", "工事完了後に実施する清掃のこと", "設計変更の調整を行うこと"], "a": 0, "e": "総合試運転調整は、主要機器単体の試運転調整が完了した時点で、空調設備・衛生設備等の装置全体を稼動状態においた上、設計が意図している機能を満足させるため、設計図書又は仕様書の数値と照合しながら各機器相互間の関連を検討します。", "p": "p.222 総合的な試運転調整"}, {"id": "ac24", "cat": "空調設備", "q": "大型ガス直だき吸収冷温水機や大型ボイラー等の機器の据付け時期として正しいものはどれか。", "c": ["基礎のコンクリート打込み後、適切な養生を行い10日間が経過した後に据え付ける", "コンクリート打込み直後に据え付ける", "養生を行わず翌日に据え付ける", "基礎が乾燥するまで30日待つ"], "a": 0, "e": "大型ガス直だき吸収冷温水機や大型ボイラー等の機器は、基礎のコンクリート打込み後、適切な養生を行い10日間が経過した後に据え付けます。", "p": "p.205 機器の据付"}, {"id": "ac25", "cat": "空調設備", "q": "冷温水配管の保温施工に関する記述として、適当でないものはどれか。", "c": ["保温材は配管に直接結束し、支持金物は保温材を貫通させて管に固定する", "保温材の上から支持する", "保温材が減内しないように幅広バンドで受ける", "横走り配管の支持及び立て管の振れ止めは、結露防止のため保温材の上から支持する"], "a": 0, "e": "横走り配管の支持（固定は除く）及び立て管の振れ止めは結露防止のため保温材の上から支持し、保温材が減内しないように幅広バンドで受けます。", "p": "p.209 冷媒配管・保温"}, {"id": "se1", "cat": "衛生設備", "q": "受水タンクのマンホールの大きさとして正しいものはどれか。", "c": ["60cm以内の円が内接できる大きさ", "30cm以内の円が内接できる大きさ", "90cm以内の円が内接できる大きさ", "大きさの規定はない"], "a": 0, "e": "保守管理のため、60cm以内の円が内接できるマンホールを設置します。マンホールは雨水・ホコリ等が入らない構造とし、みだりに開閉できないよう施錠できるものとします。", "p": "p.258 タンクの据付け"}, {"id": "se2", "cat": "衛生設備", "q": "タンクの保守点検のための空間として正しいものはどれか。", "c": ["上部には1m以上、底および壁の周辺には0.6m以上の空間を確保する", "上部には0.6m以上、底および壁の周辺には1m以上", "上部・周囲とも0.3m以上", "空間の確保は不要"], "a": 0, "e": "保守点検が外部から容易に行えるよう、上部には1m以上、底および壁の周辺には0.6m以上の空間を確保します。", "p": "p.258 タンクの据付け"}, {"id": "se3", "cat": "衛生設備", "q": "受水タンクのボールタップと電磁弁の停止位置の関係として正しいものはどれか。", "c": ["ボールタップによる給水停止位置は、電磁弁等による停止位置よりも高くなっていることを確認する", "ボールタップの停止位置は電磁弁より低くする", "両方の停止位置を同じにする", "停止位置の確認は不要である"], "a": 0, "e": "受水タンクのボールタップによる給水停止位置は、電磁弁等による停止位置よりも高くなっていることを確認します。", "p": "p.258 タンクの据付け"}, {"id": "se4", "cat": "衛生設備", "q": "汚水用水中モーターポンプのポンプ口径について、固形物を排水できるようにするための条件はどれか。", "c": ["80mm以上とする", "25mm以上とする", "50mm以下とする", "口径の規定はない"], "a": 0, "e": "汚水用水中モーターポンプは、固形物を排水できるようポンプ口径を80mm以上とします。", "p": "p.262 水中モーターポンプ"}, {"id": "se5", "cat": "衛生設備", "q": "モーターポンプの吸込み部の周囲と壁面との間隔として適当なものはどれか。", "c": ["200mm程度", "50mm程度", "500mm程度", "1,000mm程度"], "a": 0, "e": "モーターポンプの吸込み部の周囲は、壁面などから200mm程度の間隔を取ります。", "p": "p.262 ポンプユニット"}, {"id": "se6", "cat": "衛生設備", "q": "水中モーターポンプの電気工事に関する記述として正しいものはどれか。", "c": ["ケーブル接続は槽内で行わないようにする", "ケーブル接続は槽内で行う", "ケーブルは水中で露出させる", "アースは不要である"], "a": 0, "e": "ケーブル接続は槽内で行わないようにします。また、ポンプの設置位置は点検や引き上げに支障のない位置にし、起動最低水位や運転水位の制限に留意して据付深さを設定します。", "p": "p.262 水中モーターポンプ"}, {"id": "se7", "cat": "衛生設備", "q": "汚水槽の通気管について正しいものはどれか。", "c": ["他の排水系統の通気管に接続させないで単独で大気に開放し、管径は50mm以上とする", "他の通気管に接続して集合させる", "管径は25mm以上とする", "通気管は設けない"], "a": 0, "e": "汚水槽の通気管は、他の排水系統の通気管に接続させないで単独で大気に開放します。通気管の管径は50mm以上とし、建築物の外部に開口部をもたなければなりません。", "p": "p.266 ポンプ・通気"}, {"id": "se8", "cat": "衛生設備", "q": "通気管の開口部に求められる措置として正しいものはどれか。", "c": ["害虫の侵入を防止するための網を設けるなど衛生上の対策を講じる", "開口部を完全に密閉する", "開口部を室内に設ける", "特に対策は不要である"], "a": 0, "e": "開口部には、害虫の侵入を防止するための網を設けるなど、衛生上の対策を講じる必要があります。", "p": "p.266 通気管"}, {"id": "se9", "cat": "衛生設備", "q": "防火区画を貫通する給水管の保温材について正しいものはどれか。", "c": ["貫通部の前後1m以内の範囲はロックウール材とする", "全区間をポリエチレンフォームとする", "貫通部のみ保温を省略する", "保温材の種類は問わない"], "a": 0, "e": "防火区画を貫通する給水管の保温材は、貫通部の前後1m以内の範囲はロックウール材とします。", "p": "p.276 給水管（屋内）"}, {"id": "se10", "cat": "衛生設備", "q": "屋内配管の保温施工を行う時期として正しいものはどれか。", "c": ["水圧試験の後に行う", "水圧試験の前に行う", "保温施工と水圧試験を同時に行う", "水圧試験は行わない"], "a": 0, "e": "屋内配管の保温施工は水圧試験の後に行います。また、多湿箇所では保温材の継ぎ目にシーリング材を充填し確実にシールします。", "p": "p.276 給水管（屋内）"}, {"id": "se11", "cat": "衛生設備", "q": "大便器の器具給水負荷単位について正しいものはどれか。", "c": ["洗浄弁方式の方がロータンク方式より大きい", "ロータンク方式の方が洗浄弁方式より大きい", "両方式とも同じである", "器具給水負荷単位は大便器には適用されない"], "a": 0, "e": "大便器洗浄弁の器具給水負荷を10として他の器具の値を決めており、大便器の器具給水負荷単位はロータンク方式より洗浄弁方式の方が大きくなります。", "p": "p.279 大便器の特徴"}, {"id": "se12", "cat": "衛生設備", "q": "大便器のトラップについて正しい記述はどれか。", "c": ["トラップは本体と一体になっているため作り付けトラップと呼ばれ、種類によってサイホン式と非サイホン式がある", "トラップは必ず別置きとする", "すべてサイホン式である", "トラップは設けない"], "a": 0, "e": "大便器のトラップは本体と一体になっているため作り付けトラップと呼ばれ、種類によってサイホン式と非サイホン式があります。", "p": "p.279 大便器の特徴"}, {"id": "se13", "cat": "衛生設備", "q": "ガス瞬間湯沸器の出湯能力の号数の定義として正しいものはどれか。", "c": ["水温の上昇温度を25℃とした場合の出湯量1L/minを1号とする", "水温の上昇温度を10℃とした場合の出湯量1L/minを1号とする", "1時間の出湯量1Lを1号とする", "ガス消費量1kWを1号とする"], "a": 0, "e": "ガス瞬間湯沸器の出湯能力は一般に号数で表され、水温の上昇温度を25℃とした場合の出湯量1L/minを1号とします。", "p": "p.281 給湯器"}, {"id": "se14", "cat": "衛生設備", "q": "元止め式給湯器の特徴として正しいものはどれか。", "c": ["小型のためガス消費量は少ないが、一般に1箇所にしか給湯できない", "大型で複数箇所に給湯できる", "先止め式より必ず出湯能力が大きい", "給湯配管を長く接続できる"], "a": 0, "e": "元止め式給湯器は、小型のためガス消費量は少ないが、一般に1箇所にしか給湯できません。", "p": "p.281 給湯器"}, {"id": "se15", "cat": "衛生設備", "q": "FRP製タンクを屋外に設置する場合の措置として正しいものはどれか。", "c": ["日光により藻が発生し紫外線で劣化しやすいため、遮光性を有するものとする", "透明な素材を用いて内部を確認できるようにする", "紫外線劣化を防ぐため塗装は行わない", "屋外設置は禁止されている"], "a": 0, "e": "FRP製タンクは軽量で施工性に富み、耐食性・耐蝕性に優れ衛生的ですが、日光により藻が発生し紫外線により劣化しやすいため、屋外に設置する場合は藻の発生を防止できる遮光性を有するものとします。", "p": "p.281 FRP製タンク"}, {"id": "se16", "cat": "衛生設備", "q": "FRP製浄化槽の施工について正しいものはどれか。", "c": ["槽の水張りを行い、漏水がないことを確認した後に埋戻しを行う", "水張りを行わずに埋戻しを行う", "埋戻し後に本体の水平を確認する", "搬入時に型式認定の確認は不要である"], "a": 0, "e": "槽の水張りは、槽本体が水平に設置されているか、及び漏水がないかを確認するために必ず行い、その後埋戻しを行います。搬入時には国土交通大臣型式認定の表示シールにより認定番号・処理能力等を確認します。", "p": "p.272 FRP製浄化槽"}, {"id": "se17", "cat": "衛生設備", "q": "FRP製浄化槽の施工で、深く掘り過ぎて埋め戻した場合に生じるおそれがあるものはどれか。", "c": ["設置後不等沈下", "槽の浮上", "処理能力の向上", "プロワーの騒音増大"], "a": 0, "e": "FRP製浄化槽の施工では、深く掘り過ぎて埋め戻すと、設置後不等沈下するおそれがあります。", "p": "p.272 FRP製浄化槽"}, {"id": "se18", "cat": "衛生設備", "q": "高置タンク方式で揚水ポンプ（渦巻ポンプ、2台）を受水タンク室に設置する場合の留意事項として、適当でないものはどれか。", "c": ["ポンプの材質・仕様の確認は行わない", "防振基礎には固定ストッパーを設け、機器の移動・転倒防止を行う", "管の荷重が直接ポンプにかからないように支持する", "ポンプの回転軸を手で回して回転むらがないかを確認する"], "a": 0, "e": "ポンプの材質・仕様は標準仕様書等に規定されているものと合致しているか確認します。防振基礎の固定ストッパー、管荷重の支持、回転軸の確認は適切です。", "p": "p.257 令和3年度 問題3 解答例"}, {"id": "se19", "cat": "衛生設備", "q": "貯湯槽の配置に関し、保守管理の観点から留意する事項として正しいものはどれか。", "c": ["取扱い、検査及び掃除に支障のない位置に設置し、コイルが引き出せるようコイル前面には十分なスペースを確保する", "点検スペースは不要である", "コイルは引き出せない構造とする", "据付後は内部の点検を行わない"], "a": 0, "e": "貯湯槽は取扱い、検査及び掃除に支障のない位置に設置し、コイルが引き出せるようにコイル前面には十分なスペースを確保します。", "p": "p.290 平成30年度 問題3 解答例"}, {"id": "se20", "cat": "衛生設備", "q": "ステンレス鋼管のTIG溶接について正しいものはどれか。", "c": ["バックシールドガスはアルゴンまたは窒素ガスを用い、内面溶接部に酸化スケールが付着しないようにする", "バックシールドガスは酸素を用いる", "内面の酸化スケールは付着しても支障ない", "溶接後に管内面の清掃は行わない"], "a": 0, "e": "TIG溶接を用いる場合、バックシールドガスはアルゴンまたは窒素ガスを用います。また、内面溶接部は酸化スケールの付着がないようにします。", "p": "p.284 令和5年度 問題3 解答例"}, {"id": "se21", "cat": "衛生設備", "q": "ステンレス管と異種金属の支持材が直接触れる場合の措置として正しいものはどれか。", "c": ["異種金属接触腐食のおそれがあるため、必要に応じてプラスチック製等の支持材を使用する", "そのまま直接触れさせる", "支持材をすべて撤去する", "水をかけて濡らしておく"], "a": 0, "e": "ステンレス管と異種金属の支持材が直接触れる場合、異種金属接触腐食のおそれがあるので、必要に応じてプラスチック製等の支持材を使用します。", "p": "p.284 令和5年度 問題3 解答例"}, {"id": "ex1", "cat": "施工経験記述", "q": "令和6年度の試験問題の見直しにおける「施工経験記述」の取扱いとして、正しいものはどれか。", "c": ["受検者自身の経験に基づく解答を求める設問をとりやめた", "出題数が2問に増えた", "必須問題から選択問題に移った", "記述量が2倍に増えた"], "a": 0, "e": "令和6年度の見直しでは、工程管理・安全管理の設問を必須とし、受検者自身の経験に基づく解答を防ぐ観点から、経験に基づく解答を求める設問をとりやめました。空調・衛生の選択問題で経験から得た知識・知見を幅広い視点から確認する形に見直されています。", "p": "p.3 試験制度改正について"}, {"id": "ex2", "cat": "施工経験記述", "q": "施工経験記述の設問1で記述する事項の組合せとして正しいものはどれか。", "c": ["工事名・工事場所・設備工事概要（・工期・現場での立場又は役割）", "工事費・工期・安全成績", "会社名・資格・実務年数", "施工図・工程表・検査記録"], "a": 0, "e": "設問1では、その工事につき工事名、工事場所、設備工事概要、工期、現場での施工管理上の立場又は役割などを記述します（記述例では「工事主任」など）。", "p": "p.311・p.323 出題形式・記述例"}, {"id": "ex3", "cat": "施工経験記述", "q": "施工経験記述の記述例で、現場での施工管理上の立場又は役割として示されているものはどれか。", "c": ["工事主任", "施主", "設計者", "監督官"], "a": 0, "e": "記述例では「現場での施工管理上のあなたの立場又は役割」として「工事主任」と記述されています。", "p": "p.323 記述例"}, {"id": "ex4", "cat": "施工経験記述", "q": "施工経験記述の設問で、工事の「工程管理」について問われる内容として正しいものはどれか。", "c": ["工程管理上、特に重要と考えた事項と、それについてとった措置又は対応", "工程表の提出部数", "工事費の内訳", "下請業者の選定方法"], "a": 0, "e": "「上記工事を施工するにあたり『工程管理』上、あなたが特に重要と考えた事項を解答欄(1)に記述し、また、それについてとった措置又は対応を解答欄(2)に簡潔に記述する」という形式です。", "p": "p.323 記述例"}, {"id": "ex5", "cat": "施工経験記述", "q": "施工経験記述で「材料・機器の現場受入検査」について問われる内容として正しいものはどれか。", "c": ["特に重要と考えて実施した事項", "受入検査を省略した理由", "検査員の氏名と所属", "検査日数の合計"], "a": 0, "e": "「上記工事の『材料・機器の現場受入検査』において、あなたが特に重要と考えて実施した事項を解答欄に簡潔に記述しなさい」という形式です。", "p": "p.313 出題形式"}, {"id": "ex6", "cat": "施工経験記述", "q": "施工経験記述で「総合的な試運転調整又は完成に伴う自主検査」について問われる内容として正しいものはどれか。", "c": ["特に重要と考えた事項と、それについてとった措置", "試運転の実施日時のみ", "使用した測定器の型番", "参加人数"], "a": 0, "e": "「上記工事の『総合的な試運転調整』又は『完成に伴う自主検査』において、あなたが特に重要と考えた事項を解答欄の(1)に記述し、また、それについてとった措置を解答欄の(2)に簡潔に記述しなさい」という形式です。", "p": "p.314 出題形式"}, {"id": "ex7", "cat": "施工経験記述", "q": "施工経験記述の記述例で扱われている工事種別として、本書に示されているものはどれか。", "c": ["下水道配管工事", "建築基準法の確認申請", "電気設備工事のみ", "土木構造物の設計"], "a": 0, "e": "記述例の工事種別として「下水道配管工事」が示され、道の駅のトイレ改修工事（排水設備改造工事）などの例が掲載されています。", "p": "p.323 記述例（工事種別）"}, {"id": "ex8", "cat": "施工経験記述", "q": "施工経験記述の解答用紙の形式について、本書の説明として正しいものはどれか。", "c": ["試験団体より公表されていないため、概ねの内容と推測して示している", "毎年公表されており全文が掲載されている", "解答用紙はマークシートである", "解答用紙は受験者が持参する"], "a": 0, "e": "解答用紙は試験団体より公表されていないため、概ね下記のような内容と推測されるとして参考に示されています。", "p": "p.311 解答用紙の形式"}];
+const CATS = ["出題傾向","設備全般","工程管理","安全管理","空調設備","衛生設備","施工経験記述"];
+
+/* ================= STORAGE ================= */
+const KEY = "kankou_quest_v1";
+const defState = () => ({ exp:0, lv:1, streak:0, best:0, answered:0, correct:0, q:{}, badges:{}, days:{}, weakfix:0, studyStreak:0, lastStudyDay:"" });
+let S = load();
+function load(){
+  try{
+    const raw = localStorage.getItem(KEY);
+    if(!raw) return defState();
+    const o = JSON.parse(raw);
+    return Object.assign(defState(), o);
+  }catch(e){ return defState(); }
+}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+
+/* ================= LEVEL ================= */
+function needFor(lv){ return 50 + 20*lv; }            // EXP needed to go lv -> lv+1
+function cumFor(lv){ let t=0; for(let i=1;i<lv;i++) t+=needFor(i); return t; }
+function levelFromExp(exp){ let lv=1; while(exp >= cumFor(lv+1)) lv++; return lv; }
+
+const STAGES = [
+  {from:1, emoji:"🧑‍🔧", name:"配管見習い",   title:"見習い・タケル",   desc:"まだ現場に出たばかり。まずは1問正解しよう。"},
+  {from:3, emoji:"🔧",   name:"一人前の配管工", title:"配管工・タケル",   desc:"工具の扱いにも慣れてきた。基礎分野が身についてきたぞ。"},
+  {from:5, emoji:"👷",   name:"現場の職長",     title:"職長・タケル",     desc:"後輩をまとめる立場に。安全と段取りの視点が問われる。"},
+  {from:7, emoji:"📋",   name:"施工管理技士",   title:"技士・タケル",     desc:"工程表と法規を武器に、現場全体を見渡せるようになった。"},
+  {from:9, emoji:"🏆",   name:"管工事マスター（合格挑戦者）", title:"管工事マスター・タケル", desc:"全分野を制覇。合格はもう目の前だ。"}
 ];
-const defaultState={xp:0,answers:{},review:[],lastDay:'',streak:0,history:[]};let state=load(),currentFilter='all',queue=[],qi=0,selected=null,answered=false;
-function load(){try{return {...defaultState,...JSON.parse(localStorage.getItem('kankoQuest')||'{}')}}catch(e){return structuredClone(defaultState)}}function save(){localStorage.setItem('kankoQuest',JSON.stringify(state))}function day(){return new Date().toISOString().slice(0,10)}function stats(){let arr=Object.values(state.answers);let total=arr.reduce((s,x)=>s+x.n,0),ok=arr.reduce((s,x)=>s+x.ok,0);return {total,ok,rate:total?Math.round(ok/total*100):0}}
-function topicStats(t){let qs=bank.filter(q=>q.t===t),n=0,ok=0;qs.forEach(q=>{let a=state.answers[q.id];if(a){n+=a.n;ok+=a.ok}});return {n,ok,rate:n?Math.round(ok/n*100):0,coverage:qs.length}}
-function level(){return Math.floor(state.xp/100)+1}function title(){let l=level();return l<3?'見習い施工管理技士':l<6?'一人前の施工管理技士':l<10?'現場のエース':l<15?'主任技術者':l<20?'現場代理人': '管工事マスター'}function rank(){let r=stats().rate;return stats().total<5?'E':r>=90?'S':r>=80?'A':r>=70?'B':r>=60?'C':'D'}
-function update(){let l=level(),xp=state.xp%100,s=stats();document.getElementById('level').textContent=`Lv.${l} ${title()}`;document.getElementById('xpfill').style.width=xp+'%';document.getElementById('xptext').textContent=`${xp} / 100 XP`;document.getElementById('totalxp').textContent=state.xp;document.getElementById('streak').textContent=state.streak;document.getElementById('rank').textContent=rank();document.getElementById('todayDone').textContent=state.history.filter(x=>x.date===day()).length;let today=state.history.filter(x=>x.date===day());document.getElementById('todayCorrect').textContent=today.length?Math.round(today.filter(x=>x.ok).length/today.length*100)+'%':'—';document.getElementById('allDone').textContent=s.total;document.getElementById('allRate').textContent=s.total?s.rate+'%':'—';document.getElementById('sTotal').textContent=s.total;document.getElementById('sRate').textContent=s.total?s.rate+'%':'—';let ts=topics.map(t=>[t,topicStats(t)]).filter(x=>x[1].n).sort((a,b)=>a[1].rate-b[1].rate);document.getElementById('sWeak').textContent=ts.length?ts[0][0]:'—';document.getElementById('sStrong').textContent=ts.length?ts[ts.length-1][0]:'—';document.getElementById('charLevel').textContent=`Lv.${l} ${title()}`;document.getElementById('charTitle').textContent=title();document.getElementById('charXP').textContent=state.xp+' XP';document.getElementById('charBar').style.width=xp+'%';document.getElementById('statKnowledge').textContent=1+Math.floor(state.xp/80);document.getElementById('statSkill').textContent=1+Math.floor(s.ok/5);document.getElementById('statFocus').textContent=1+Math.floor(state.streak/2);document.getElementById('statTrust').textContent=1+Math.floor(s.rate/15);let em=l<3?'🧑‍🔧':l<6?'👷':l<10?'🦺':l<15?'🧑‍🏭':l<20?'🏗️':'🏆';document.getElementById('avatar').textContent=em;document.getElementById('avatar2').textContent=em;document.getElementById('homeTopics').innerHTML=topics.map(t=>topicHTML(t)).join('');document.getElementById('topicAnalysis').innerHTML=topics.map(t=>topicHTML(t,true)).join('');document.getElementById('advice').innerHTML=ts.length?`現在の重点分野は<strong>${ts[0][0]}</strong>です。まずはこの分野を5問解き、正答率の変化を確認しましょう。得意分野の<strong>${ts[ts.length-1][0]}</strong>も定期的に解いて知識を維持しましょう。`:'まずは各分野を解いて、実力データを蓄積しましょう。';document.getElementById('recommend').innerHTML=ts.length?`<div class="quest"><b>🎯 ${ts[0][0]}を集中攻略</b><p class="muted">現在の正答率 ${ts[0][1].rate}%。この分野から5問出題します。</p><button class="btn" onclick="startQuiz('${ts[0][0]}')">苦手分野に挑戦</button></div>`:'<p class="muted">まずは全分野から挑戦しましょう。</p>';document.getElementById('titles').innerHTML=[['📘','学習開始',s.total>=1],['🧱','基礎固め',s.total>=10],['🎯','正答率70%',s.total>=5&&s.rate>=70],['🔥','連続学習',state.streak>=3],['🏅','50問突破',s.total>=50],['👑','管工事マスター',l>=20]].map(x=>`<div class="quest row"><span>${x[0]} ${x[1]}</span><span class="badge ${x[2]?'strong':''}">${x[2]?'獲得':'未獲得'}</span></div>`).join('');renderReview()}
-function topicHTML(t,detail=false){let s=topicStats(t),label=s.n<3?'データ不足':s.rate<60?'苦手':s.rate>=85?'得意':'標準',cls=label==='苦手'?'weak':label==='得意'?'strong':'';return `<div class="topic"><div class="topicline"><b>${t}</b><span>${s.n?s.rate+'%':'未学習'} ${detail?`<span class="badge ${cls}">${label}</span>`:''}</span></div><div class="bar"><i style="width:${s.rate}%"></i></div><div class="muted">${s.ok}/${s.n} 正解　${s.n}問解答</div></div>`}
-function renderReview(){let ids=[...new Set([...state.review,...bank.filter(q=>state.answers[q.id]?.n>0&&state.answers[q.id].ok<state.answers[q.id].n).map(q=>q.id)])];document.getElementById('reviewList').innerHTML=ids.length?ids.map(id=>{let q=bank.find(x=>x.id===id);return `<div class="quest"><div class="row"><b>${q.t}</b><button class="btn light" onclick="startSingle(${id})">復習する</button></div><div>${q.q}</div></div>`}).join(''):'<p class="muted">復習対象はありません。間違えた問題は自動で追加されます。</p>'}
-function setTab(t){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('hidden',x.id!==t));document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('active',x.dataset.tab===t));if(t==='stats'||t==='home'||t==='character'||t==='review')update()};document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
-function buildFilters(){document.getElementById('filters').innerHTML=[['all','全分野'],...topics.map(t=>[t,t])].map(([v,l])=>`<button class="chip ${currentFilter===v?'sel':''}" onclick="currentFilter='${v}';buildFilters()">${l}</button>`).join('')};function startQuiz(filter='all'){currentFilter=filter;buildFilters();queue=bank.filter(q=>filter==='all'||q.t===filter).sort(()=>Math.random()-.5);qi=0;setTab('quiz');showQ()};function startSingle(id){queue=[bank.find(q=>q.id===id)];qi=0;setTab('quiz');showQ()}
-function showQ(){selected=null;answered=false;let q=queue[qi];if(!q){document.getElementById('questionArea').innerHTML=`<div class="feedback good"><b>クエストクリア！</b><br>今回の出題は終了です。獲得した経験値と分野別の成績を確認しましょう。</div><button class="btn full" onclick="setTab('stats')">実力分析を見る</button>`;document.getElementById('progress').textContent='完了';return}document.getElementById('qcount').textContent=`${qi+1} / ${queue.length}`;document.getElementById('progress').textContent=`問題 ${qi+1} / ${queue.length}`;document.getElementById('questionArea').innerHTML=`<div class="qmeta">${q.t}　|　4択・記述テーマ対策</div><div class="qtitle">${q.q}</div>${q.c.map((c,i)=>`<div class="choice" id="c${i}" onclick="pick(${i})"><span class="letter">${'ABCD'[i]}</span><span>${c}</span></div>`).join('')}<button class="btn full" id="answerBtn" disabled onclick="checkAnswer()">回答する</button><div id="explain"></div><div class="row" style="margin-top:12px"><button class="btn light" onclick="toggleReview(${q.id})">☆ あとで復習</button><button class="btn" id="nextBtn" disabled onclick="nextQ()">次の問題 →</button></div><p class="muted">${q.src}</p>`}
-function pick(i){if(answered)return;selected=i;document.querySelectorAll('.choice').forEach((x,j)=>x.classList.toggle('picked',i===j));document.getElementById('answerBtn').disabled=false}
-function checkAnswer(){if(selected===null||answered)return;answered=true;let q=queue[qi],ok=selected===q.a;document.querySelectorAll('.choice').forEach((x,j)=>{if(j===q.a)x.classList.add('correct');else if(j===selected)x.classList.add('wrong')});let a=state.answers[q.id]||{n:0,ok:0};a.n++;if(ok)a.ok++;state.answers[q.id]=a;if(!ok&&!state.review.includes(q.id))state.review.push(q.id);let today=day();if(state.lastDay!==today){let y=new Date(Date.now()-86400000).toISOString().slice(0,10);state.streak=state.lastDay===y?state.streak+1:1;state.lastDay=today}let gain=ok?10:3;if(ok&&state.history.slice(-2).every(x=>x.ok))gain+=3;if(!ok)gain+=0;state.xp+=gain;state.history.push({id:q.id,date:today,ok});save();document.getElementById('explain').innerHTML=`<div class="feedback ${ok?'good':'bad'}"><b>${ok?'正解！':'不正解'}</b>　${ok?'+'+gain+' XP':'+'+gain+' XP'}<br>${q.e}</div>`;document.getElementById('answerBtn').disabled=true;document.getElementById('nextBtn').disabled=false;update()}
-function nextQ(){qi++;showQ()}function toggleReview(id){if(state.review.includes(id))state.review=state.review.filter(x=>x!==id);else state.review.push(id);save();renderReview();alert(state.review.includes(id)?'復習リストに追加しました':'復習リストから外しました')}
-update();buildFilters();if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-</script></body></html>
+function stageOf(lv){ let s=STAGES[0]; for(const st of STAGES) if(lv>=st.from) s=st; return s; }
+
+/* ================= BADGES ================= */
+const BADGES = [
+  {id:"first",   i:"🌱", n:"初出陣",     cond:()=>S.correct>=1},
+  {id:"s5",      i:"🔥", n:"5連続",      cond:()=>S.best>=5},
+  {id:"s10",     i:"⚡", n:"10連続",     cond:()=>S.best>=10},
+  {id:"c50",     i:"📘", n:"50問",       cond:()=>S.answered>=50},
+  {id:"c100",    i:"📚", n:"100問",      cond:()=>S.answered>=100},
+  {id:"lv3",     i:"🔧", n:"Lv.3",       cond:()=>S.lv>=3},
+  {id:"lv5",     i:"👷", n:"Lv.5",       cond:()=>S.lv>=5},
+  {id:"lv7",     i:"📋", n:"Lv.7",       cond:()=>S.lv>=7},
+  {id:"lv9",     i:"🏆", n:"Lv.9",       cond:()=>S.lv>=9},
+  {id:"fix",     i:"🎯", n:"苦手克服",   cond:()=>S.weakfix>=5},
+  {id:"perfect", i:"💎", n:"全問正解",   cond:()=>S.badges._perfect},
+  {id:"allcat",  i:"🌟", n:"全分野70%",  cond:()=>CATS.every(c=>{const t=catStat(c); return t.seen>=3 && t.ok/t.seen>=0.7;})}
+];
+
+/* ================= HELPERS ================= */
+function qStat(id){ return S.q[id] || {s:0,c:0,w:0}; }
+function catList(){ return CATS.filter(c=>BANK.some(q=>q.cat===c)); }
+function catStat(cat){
+  let seen=0, ok=0, total=0;
+  for(const q of BANK){ if(q.cat!==cat) continue; total++; const st=S.q[q.id]; if(st){ seen+=1; ok+= st.ok?1:0; } }
+  return {seen, ok, total, rate: seen? ok/seen : 0};
+}
+function statusOf(q){
+  const st = S.q[q.id];
+  if(!st || !st.seen) return "none";
+  const r = st.ok/st.seen;
+  if(r>=0.8) return "good";
+  if(r>=0.5) return "mid";
+  return "bad";
+}
+function weakScore(q){
+  const st=S.q[q.id];
+  if(!st||!st.seen) return null;
+  const r = st.ok/st.seen;
+  if(r>=0.8 && st.seen>=2) return null;  // mastered
+  return 1 - r;                           // higher = weaker
+}
+function weakQuestions(){
+  return BANK.filter(q=>{ const w=weakScore(q); return w!==null && w>0.2; })
+             .sort((a,b)=> weakScore(b)-weakScore(a));
+}
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; }
+function todayKey(){ const d=new Date(); return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate(); }
+
+/* ================= RENDER: HOME ================= */
+function renderHome(){
+  const lv = S.lv, st = stageOf(lv);
+  const base = cumFor(lv), next = cumFor(lv+1);
+  const cur = S.exp - base, span = next - base;
+  document.getElementById("hdLv").textContent = "Lv."+lv;
+  document.getElementById("ava").textContent = st.emoji;
+  document.getElementById("pTitle").textContent = st.title;
+  document.getElementById("pName").textContent = st.name;
+  document.getElementById("pMeta").textContent = st.desc;
+  document.getElementById("xpfill").style.width = Math.max(3, Math.min(100, cur/span*100))+"%";
+  document.getElementById("xpTxt").textContent = cur+" / "+span+" EXP（累計 "+S.exp+"）";
+  document.getElementById("streakTxt").textContent = "連続正解 "+S.streak+"（最高 "+S.best+"）";
+
+  // stats
+  const kCats=["設備全般","空調設備","衛生設備","施工経験記述","出題傾向"];
+  let kS=0,kO=0;
+  kCats.forEach(c=>{const t=catStat(c); kS+=t.seen; kO+=t.ok;});
+  const tP=catStat("工程管理"), tS=catStat("安全管理");
+  const mk=(seen,ok)=> seen? Math.min(99, Math.round(10 + 89*(ok/seen))) : 10;
+  const kv=mk(kS,kO), pv=mk(tP.seen,tP.ok), sv=mk(tS.seen,tS.ok);
+  document.getElementById("stK").textContent=kv; document.getElementById("stKb").style.width=kv+"%";
+  document.getElementById("stP").textContent=pv; document.getElementById("stPb").style.width=pv+"%";
+  document.getElementById("stS").textContent=sv; document.getElementById("stSb").style.width=sv+"%";
+
+  const tk = todayKey();
+  document.getElementById("todayCnt").textContent = "本日 "+(S.days[tk]||0)+"問 ・ 連続学習 "+(S.studyStreak||0)+"日";
+
+  // weak
+  const wq = weakQuestions();
+  document.getElementById("weakHomeSub").textContent = "苦手な問題："+wq.length+"問";
+
+  // cats
+  const catBox = document.getElementById("catList");
+  catBox.innerHTML = catList().map(c=>{
+    const t=catStat(c);
+    const s = t.seen===0 ? "none" : (t.rate>=0.8?"good":t.rate>=0.5?"mid":"bad");
+    const label = {good:"得意",mid:"ふつう",bad:"苦手",none:"未挑戦"}[s];
+    const col = {good:"var(--green)",mid:"var(--gold)",bad:"var(--red)",none:"#33435e"}[s];
+    return `<div class="catrow">
+      <div style="flex:1;min-width:0">
+        <div class="nm">${c}</div>
+        <div class="cnt">${t.seen} / ${t.total}問 解答済</div>
+        <div class="mini"><i style="width:${t.seen?Math.round(t.rate*100):0}%;background:${col}"></i></div>
+      </div>
+      <div class="tag ${s}">${label}</div>
+      <div class="pct">${t.seen?Math.round(t.rate*100)+"%":"—"}</div>
+    </div>`;
+  }).join("");
+
+  // badges
+  const got = BADGES.filter(b=>S.badges[b.id]).length;
+  document.getElementById("badgeCnt").textContent = got+" / "+BADGES.length;
+  document.getElementById("badgeGrid").innerHTML = BADGES.map(b=>
+    `<div class="bg ${S.badges[b.id]?"on":""}"><div class="i">${b.i}</div><div class="n">${b.n}</div></div>`).join("");
+
+  // stages
+  document.getElementById("stageList").innerHTML = STAGES.map((s,i)=>{
+    const nx = STAGES[i+1];
+    const cls = lv>=s.from ? (nx && lv>=nx.from ? "stg done" : "stg cur") : "stg";
+    return `<div class="${cls}"><span class="e">${s.emoji}</span><span style="flex:1">${s.name}</span><span style="font-size:10px">Lv.${s.from}〜</span></div>`;
+  }).join("");
+}
+
+/* ================= RENDER: SETUP ================= */
+function renderSetup(){
+  const box = document.getElementById("startCats");
+  box.innerHTML = catList().map(c=>{
+    const t=catStat(c);
+    const s = t.seen===0?"none":(t.rate>=0.8?"good":t.rate>=0.5?"mid":"bad");
+    const label={good:"得意",mid:"ふつう",bad:"苦手",none:"未挑戦"}[s];
+    return `<button class="catrow" style="cursor:pointer;font-family:inherit;width:100%;text-align:left" data-cat="${c}">
+      <div style="flex:1;min-width:0">
+        <div class="nm">${c}</div>
+        <div class="cnt">${t.total}問 ・ 正答率 ${t.seen?Math.round(t.rate*100)+"%":"—"}</div>
+      </div>
+      <div class="tag ${s}">${label}</div>
+      <div style="color:var(--cyan);font-weight:800">▶</div>
+    </button>`;
+  }).join("");
+  box.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>startQuiz(BANK.filter(q=>q.cat===b.dataset.cat), b.dataset.cat));
+  document.getElementById("allSub").textContent = "全"+BANK.length+"問を一気に";
+}
+
+/* ================= QUIZ ENGINE ================= */
+let QZ = null;
+
+function startQuiz(list, label, size){
+  let qs = shuffle(list);
+  if(size) qs = qs.slice(0,size);
+  if(!qs.length){ toast("出題できる問題がありません"); return; }
+  QZ = { list:qs, i:0, ok:0, exp:0, answered:false, label:label||"ランダム", missed:[], startExp:S.exp, total:qs.length };
+  document.getElementById("setup").classList.add("hide");
+  document.getElementById("result").classList.add("hide");
+  document.getElementById("quiz").classList.remove("hide");
+  switchTab("play");
+  renderQ();
+}
+
+function renderQ(){
+  const q = QZ.list[QZ.i];
+  QZ.answered = false;
+  document.getElementById("qCat").textContent = q.cat;
+  document.getElementById("qProg").textContent = (QZ.i+1)+" / "+QZ.total;
+  document.getElementById("qText").textContent = q.q;
+  document.getElementById("qFb").innerHTML = "";
+  document.getElementById("btnNext").classList.add("hide");
+
+  // shuffle choices, keep answer
+  const opts = q.c.map((t,idx)=>({t, ok: idx===q.a}));
+  QZ.opts = shuffle(opts);
+  const box = document.getElementById("qChoices");
+  box.innerHTML = QZ.opts.map((o,i)=>`<button class="ch" data-i="${i}"><span class="num">${"ABCD"[i]}</span><span>${o.t}</span></button>`).join("");
+  box.querySelectorAll(".ch").forEach(b=>b.onclick=()=>answer(parseInt(b.dataset.i)));
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function answer(i){
+  if(QZ.answered) return;
+  QZ.answered = true;
+  const q = QZ.list[QZ.i];
+  const picked = QZ.opts[i];
+  const ok = picked.ok;
+  const btns = document.querySelectorAll("#qChoices .ch");
+  btns.forEach((b,idx)=>{ b.disabled = true; if(QZ.opts[idx].ok) b.classList.add("ok"); if(idx===i && !ok) b.classList.add("ng"); });
+
+  // state
+  const st = S.q[q.id] || {seen:0, ok:0, ng:0};
+  const wasWeak = st.seen>0 && (st.ok/st.seen) < 0.6;
+  st.seen++; if(ok) st.ok++; else st.ng++;
+  S.q[q.id]=st;
+  S.answered++; if(ok){ S.correct++; S.streak++; if(S.streak>S.best) S.best=S.streak; } else { S.streak=0; }
+  if(ok && wasWeak) S.weakfix++;
+  const tk = todayKey();
+  if(S.lastStudyDay!==tk){
+    const d=new Date(); d.setDate(d.getDate()-1);
+    const prev=d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+    S.studyStreak = S.lastStudyDay===prev ? (S.studyStreak||0)+1 : 1;
+    S.lastStudyDay=tk;
+  }
+  S.days[tk]=(S.days[tk]||0)+1;
+
+  const gain = ok?10:2;
+  S.exp += gain; QZ.exp += gain;
+  const before = S.lv; S.lv = levelFromExp(S.exp);
+  if(ok) QZ.ok++; else QZ.missed.push(q);
+
+  // feedback
+  const fb = document.getElementById("qFb");
+  fb.innerHTML = `<div class="fb ${ok?"good":"bad"}">
+      <div class="ttl">${ok?"⭕ 正解！":"❌ 不正解…"}
+        <span class="expgain">+${gain} EXP</span></div>
+      <div class="exp"><b>正解：</b>${q.c[q.a]}</div>
+      <div class="exp">${q.e}</div>
+      <div class="src">📖 出典：${q.p}</div>
+    </div>`;
+  document.getElementById("btnNext").classList.remove("hide");
+  document.getElementById("btnNext").textContent = (QZ.i+1>=QZ.total) ? "結果を見る ▶" : "次の問題へ ▶";
+
+  checkBadges();
+  save();
+  renderHome();
+  if(S.lv>before) showLevelUp(S.lv);
+}
+
+function nextQ(){
+  if(QZ.i+1>=QZ.total){ finishQuiz(); return; }
+  QZ.i++; renderQ();
+}
+
+function finishQuiz(){
+  document.getElementById("quiz").classList.add("hide");
+  document.getElementById("result").classList.remove("hide");
+  const rate = Math.round(QZ.ok/QZ.total*100);
+  document.getElementById("resEmoji").textContent = rate>=90?"🏆":rate>=70?"🎉":rate>=50?"💪":"📝";
+  document.getElementById("resTitle").textContent = rate>=90?"パーフェクト！":rate>=70?"クエスト完了！":rate>=50?"あと少し！":"復習あるのみ";
+  document.getElementById("resSub").textContent = QZ.label+" ・ "+QZ.total+"問";
+  document.getElementById("resOk").textContent = QZ.ok+" / "+QZ.total;
+  document.getElementById("resExp").textContent = "+"+QZ.exp;
+  document.getElementById("resRate").textContent = rate+"%";
+  if(rate===100 && QZ.total>=10){ S.badges._perfect=true; save(); }
+
+  const mw = document.getElementById("resMissWrap");
+  if(QZ.missed.length){
+    mw.classList.remove("hide");
+    document.getElementById("resMiss").innerHTML = QZ.missed.map(q=>
+      `<div class="qitem"><span class="st wkg">✕</span><div class="tx">${q.q}<div class="pg">${q.p}</div></div></div>`).join("");
+  } else mw.classList.add("hide");
+  renderHome();
+  checkBadges(); save();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+/* ================= RENDER: WEAK ================= */
+function renderWeak(){
+  const wq = weakQuestions();
+  const done = BANK.filter(q=>S.q[q.id]&&S.q[q.id].seen).length;
+  document.getElementById("weakSummary").innerHTML =
+    `解答済み <b style="color:#fff">${done}</b> / ${BANK.length}問<br>
+     苦手判定 <b style="color:var(--red)">${wq.length}</b>件 ・ 苦手克服 <b style="color:var(--green)">${S.weakfix}</b>回<br>
+     <span style="font-size:11px">※正答率80%未満の問題を中心に、正答状況から苦手候補を抽出しています。</span>`;
+  document.getElementById("weakSub").textContent = wq.length? wq.length+"問を出題（正答率の低い順）" : "苦手な問題はまだありません";
+  document.getElementById("btnWeakStart").disabled = !wq.length;
+
+  document.getElementById("weakCount").textContent = wq.length+"件";
+  document.getElementById("weakList").innerHTML = wq.length
+    ? wq.slice(0,40).map(q=>{
+        const st=S.q[q.id];
+        return `<div class="qitem"><span class="st wkg">△</span><div class="tx">${q.q}
+          <div class="pg">${q.cat} ・ 正答率 ${Math.round(st.ok/st.seen*100)}%（${st.ok}/${st.seen}） ・ ${q.p}</div></div></div>`;
+      }).join("")
+    : `<div class="qitem"><span class="st un">–</span><div class="tx">まだ苦手な問題はありません。学習を進めると自動で抽出されます。</div></div>`;
+
+  const strong = BANK.filter(q=>{const st=S.q[q.id]; return st&&st.seen>=1&&st.ok/st.seen>=0.8;}).sort((a,b)=>a.cat.localeCompare(b.cat));
+  document.getElementById("strongCount").textContent = strong.length+"件";
+  document.getElementById("strongList").innerHTML = strong.length
+    ? strong.slice(0,60).map(q=>`<div class="qitem"><span class="st done">○</span><div class="tx">${q.q}
+        <div class="pg">${q.cat} ・ ${q.p}</div></div></div>`).join("")
+    : `<div class="qitem"><span class="st un">–</span><div class="tx">正答率80%以上の問題がここに並びます。</div></div>`;
+}
+
+/* ================= RENDER: DEX ================= */
+function renderDex(){
+  document.getElementById("dexBody").innerHTML = catList().map(c=>{
+    const qs = BANK.filter(q=>q.cat===c);
+    const rows = qs.map(q=>{
+      const s = statusOf(q);
+      const ic = s==="good"?"○":s==="mid"?"△":s==="bad"?"△":"・";
+      const cl = s==="good"?"done":(s==="none"?"un":"wkg");
+      return `<div class="qitem"><span class="st ${cl}">${ic}</span><div class="tx">${q.q}<div class="pg">${q.p}</div></div></div>`;
+    }).join("");
+    return `<div class="sec"><div class="sech"><h2>${c}</h2><span class="sub">${qs.length}問</span></div>
+      <div class="card" style="padding:4px 0">${rows}</div></div>`;
+  }).join("");
+}
+
+/* ================= RENDER: STATUS ================= */
+function renderStatus(){
+  const rate = S.answered? Math.round(S.correct/S.answered*100):0;
+  document.getElementById("sTotal").textContent = S.answered;
+  document.getElementById("sRate").textContent = rate+"%";
+  document.getElementById("sLv").textContent = S.lv;
+
+  document.getElementById("catBars").innerHTML = catList().map(c=>{
+    const t=catStat(c);
+    const r = t.seen? Math.round(t.rate*100):0;
+    return `<div style="margin-bottom:10px">
+      <div style="display:flex;font-size:11.5px"><span style="font-weight:800">${c}</span>
+        <span style="margin-left:auto;color:var(--dim)">${t.seen}問 ・ ${r}%</span></div>
+      <div class="mini" style="height:7px"><i style="width:${r}%;background:${r>=80?"var(--green)":r>=50?"var(--gold)":"var(--red)"}"></i></div>
+    </div>`;
+  }).join("");
+
+  const wq = weakQuestions();
+  const byCat = {};
+  wq.forEach(q=>{ byCat[q.cat]=(byCat[q.cat]||0)+1; });
+  const items = Object.entries(byCat).sort((a,b)=>b[1]-a[1]);
+  document.getElementById("weakBreak").innerHTML = items.length
+    ? items.map(([c,n])=>`<div style="display:flex"><span>${c}</span><span style="margin-left:auto;color:var(--red);font-weight:800">${n}件</span></div>`).join("")
+      + `<div style="margin-top:8px;font-size:11px">最も苦手な分野：<b style="color:var(--red)">${items[0][0]}</b> から攻めましょう。</div>`
+    : "苦手な問題はありません。全分野を安定して解けています。";
+}
+
+/* ================= TABS ================= */
+function switchTab(t){
+  ["home","play","weak","dex","status","tech","mock"].forEach(x=>{
+    document.getElementById("tab-"+x).classList.toggle("hide", x!==t);
+  });
+  document.querySelectorAll(".nv button").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
+  if(t==="home") renderHome();
+  if(t==="play") renderSetup();
+  if(t==="weak") renderWeak();
+  if(t==="dex") renderDex();
+  if(t==="status") renderStatus();
+  if(t==="tech") renderTech('空調設備');
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+document.querySelectorAll(".nv button").forEach(b=>b.onclick=()=>{
+  if(QZ && !document.getElementById("quiz").classList.contains("hide") && b.dataset.tab!=="play"){
+    // leaving mid-quiz: keep quiz state, just hide
+  }
+  switchTab(b.dataset.tab);
+});
+
+/* ================= UI EXTRAS ================= */
+let toastT=null;
+function toast(msg){
+  const el=document.getElementById("toast");
+  el.textContent=msg; el.classList.add("show");
+  clearTimeout(toastT); toastT=setTimeout(()=>el.classList.remove("show"),1800);
+}
+function showLevelUp(lv){
+  const st = stageOf(lv);
+  document.getElementById("lvlEmoji").textContent = st.emoji;
+  document.getElementById("lvlTitle").textContent = "LEVEL UP!  Lv."+lv;
+  document.getElementById("lvlDesc").textContent = st.name+" に成長した！";
+  document.getElementById("lvlg").classList.add("on");
+  document.getElementById("ava").classList.add("rankup");
+  setTimeout(()=>document.getElementById("ava").classList.remove("rankup"),800);
+}
+document.getElementById("lvlOk").onclick=()=>document.getElementById("lvlg").classList.remove("on");
+
+function checkBadges(){
+  let newly=[];
+  BADGES.forEach(b=>{
+    if(!S.badges[b.id]){
+      let ok=false; try{ ok=b.cond(); }catch(e){}
+      if(ok){ S.badges[b.id]=true; newly.push(b); }
+    }
+  });
+  if(newly.length){
+    save();
+    toast("🏅 称号獲得："+newly.map(b=>b.n).join(" / "));
+    renderHome();
+  }
+}
+
+/* ================= EVENTS ================= */
+document.getElementById("btnQuick").onclick = ()=>startQuiz(BANK,"ランダム10問",10);
+document.getElementById("btnRandom20").onclick = ()=>startQuiz(BANK,"ランダム20問",20);
+document.getElementById("btnAll").onclick = ()=>startQuiz(BANK,"全問チャレンジ");
+document.getElementById("btnWeakHome").onclick = ()=>{ startQuiz(weakQuestions(),"苦手特訓"); };
+document.getElementById("btnWeakStart").onclick = ()=>{ startQuiz(weakQuestions(),"苦手特訓"); };
+document.getElementById("btnWeakNow").onclick = ()=>{ const w=weakQuestions(); startQuiz(w.length?w:QZ.missed,"間違い復習"); };
+document.getElementById("btnAgain").onclick = ()=>{ if(QZ) startQuiz(BANK.filter(q=>q.cat===QZ.list[0].cat), QZ.label); };
+document.getElementById("btnHome2").onclick = ()=>{ switchTab("home"); };
+document.getElementById("btnNext").onclick = nextQ;
+document.getElementById("btnQuit").onclick = ()=>{ QZ=null; document.getElementById("quiz").classList.add("hide"); document.getElementById("setup").classList.remove("hide"); switchTab("play"); };
+document.getElementById("btnReset").onclick = ()=>{
+  if(confirm("学習履歴・レベル・称号をすべてリセットします。よろしいですか？")){
+    S = defState(); save(); renderHome(); renderStatus(); renderWeak(); renderDex(); toast("リセットしました");
+  }
+};
+
+/* ================= LOCAL BACKUP ================= */
+document.getElementById("btnExport").onclick = ()=>{
+  const payload={app:"kanko-quest",version:2,exportedAt:new Date().toISOString(),state:S};
+  const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+  const url=URL.createObjectURL(blob); const a=document.createElement("a");
+  a.href=url; a.download="kanko-quest-backup-"+todayKey()+".json"; a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000); toast("学習データを書き出しました");
+};
+document.getElementById("btnImport").onclick=()=>document.getElementById("importFile").click();
+document.getElementById("importFile").onchange=async ev=>{
+  const file=ev.target.files&&ev.target.files[0]; if(!file)return;
+  try{
+    const data=JSON.parse(await file.text()); const incoming=data.state||data;
+    if(!incoming || typeof incoming.exp!=="number" || !incoming.q || typeof incoming.q!=="object") throw new Error("invalid");
+    if(!confirm("現在の学習データをバックアップ内容で置き換えます。よろしいですか？")) return;
+    S=Object.assign(defState(),incoming); S.lv=levelFromExp(S.exp); save();
+    renderHome();renderSetup();renderStatus();renderWeak();renderDex();toast("バックアップを復元しました");
+  }catch(e){alert("バックアップファイルを読み込めませんでした。管工事クエストのJSONバックアップを選択してください。");}
+  finally{ev.target.value="";}
+};
+
+
+/* ===== TECHNICAL WRITING & MOCK EXAM EXTENSION ===== */
+const TECH = [
+ {id:'ta1',cat:'空調設備',title:'冷温水配管の保温・支持',prompt:'冷温水配管の保温施工と支持方法について、結露防止および保温材の損傷防止の観点から、施工上の留意点と確認方法を記述してください。',hint:'関連する既存問題：ac25（冷温水配管の保温施工）／原資料参照：既存問題の出典表示を確認。',model:['横走り配管の支持（固定部を除く）や立て管の振れ止めは、結露防止を考慮して保温材の外側から支持する。','保温材が局部的に圧縮されないよう幅広バンド等で荷重を分散する。','継目・端部・弁類まわりの隙間や防湿層の連続性を確認し、結露・熱損失を防ぐ。'],rubric:['保温材の連続性・防湿層','支持部の熱橋・圧縮対策','施工後の外観・結露リスク確認']},
+ {id:'ta2',cat:'空調設備',title:'ダクトのフランジ接合・気密',prompt:'共板フランジ工法によるダクト接合について、接合部の気密性を確保するための施工上の留意点と検査方法を記述してください。',hint:'関連する既存問題：ac19（共板フランジ工法）／寸法値は原資料・仕様書で再確認してください。',model:['フランジ部の変形・かみ合わせ・締付け状態を確認し、指定された押え金具の配置間隔を守る。','接合面の汚れや異物を除去し、指定シール材を切れ目なく施工する。','施工後に接合部のシール欠損、隙間、金具の緩みを目視確認し、必要に応じ漏れ試験・風量確認を行う。'],rubric:['工法・部材の理解','シール施工の具体性','検査・是正方法']},
+ {id:'ta3',cat:'空調設備',title:'送風機の風量調整',prompt:'送風機の試運転調整で、設計風量と実測風量に差がある場合の調整手順と、調整後の確認事項を記述してください。',hint:'関連する既存問題：s7〜s10（送風機特性・作動点・抵抗曲線）。',model:['フィルター・ダンパー・ベルト・回転方向等を確認し、異常や閉塞を除去する。','各吹出口・吸込口の風量を測定し、系統全体のバランスを見ながらダンパー等で調整する。','調整後は各端末風量、総風量、機器電流・異音・振動を確認し、測定値を記録する。'],rubric:['事前点検','測定と系統バランス調整','調整後の性能・記録確認']},
+ {id:'ta4',cat:'空調設備',title:'総合試運転調整',prompt:'空調設備の総合試運転調整について、単体試運転後に実施する目的、確認内容および記録すべき事項を記述してください。',hint:'関連する既存問題：ac23（総合的な試運転調整）。',model:['主要機器の単体試運転完了後、設備全体を稼働させ、設計図書・仕様書の性能値と照合する。','熱源・ポンプ・空調機・自動制御・端末機器の相互連動、温度・圧力・流量・風量を確認する。','設定値・測定値・調整内容・異常と是正結果を記録し、要求機能を満たすことを確認する。'],rubric:['単体試運転との違い','機器間連動・性能確認','測定記録・是正']},
+ {id:'ta5',cat:'空調設備',title:'機器据付けと基礎',prompt:'大型空調機器を基礎上に据え付ける際、基礎・アンカー・水平・防振・保守空間について確認すべき事項を記述してください。',hint:'関連する既存問題：設備全般の機器据付・耐震に関する設問。具体的な養生期間やアンカー仕様は機器仕様・設計図書で照合してください。',model:['基礎寸法・強度・養生状況・アンカー位置が承認図および機器仕様に適合することを確認する。','据付け後は水平・芯出し・固定状態・防振装置の納まりを確認し、配管荷重を機器に負担させない。','搬入・点検・部品交換のスペース、地震時の移動・転倒防止を確認する。'],rubric:['基礎・アンカー確認','水平・防振・配管荷重','耐震・保守性']},
+ {id:'ts1',cat:'衛生設備',title:'受水タンクの据付け・保守',prompt:'受水タンクの据付けに際し、衛生性、保守点検性、給水制御の観点から留意事項と確認方法を記述してください。',hint:'関連する既存問題：se1〜se3（マンホール・点検空間・給水停止位置）。寸法条件は原資料・適用基準で再確認してください。',model:['マンホールの防水・防塵・施錠、通気部の防虫など衛生対策を確認する。','上部・側面・底部の点検空間を確保し、清掃・点検・部品交換が可能な配置とする。','ボールタップと電磁弁等の作動・停止水位の関係を確認し、越流や給水不良を防止する。'],rubric:['衛生対策','点検空間・維持管理','給水制御・作動確認']},
+ {id:'ts2',cat:'衛生設備',title:'汚水槽・排水ポンプ',prompt:'汚水槽と水中モーターポンプの施工・試運転について、通気、ポンプ配置、電気接続、運転水位の観点から留意事項を記述してください。',hint:'関連する既存問題：se4〜se8（水中ポンプ・汚水槽通気）。',model:['汚水槽の通気は他系統と安易に共用せず、設計図書に従い単独で屋外へ開放し、開口部の防虫措置を行う。','ポンプは点検・引上げが可能な位置に据え付け、吸込み条件・壁との離隔・固形物通過条件を確認する。','ケーブル接続部を槽内に設けない納まりとし、起動・停止水位、交互運転、警報、逆止弁等の動作を試験する。'],rubric:['通気・衛生','ポンプ配置・保守性','電気・制御・試運転']},
+ {id:'ts3',cat:'衛生設備',title:'屋内給水配管の試験・保温',prompt:'屋内給水配管の施工完了時に行う試験・検査と、その後の保温施工で注意すべき事項を記述してください。',hint:'関連する既存問題：se9・se10（防火区画貫通部・水圧試験後の保温）。保温材の仕様は区画条件・認定工法・設計図書を確認してください。',model:['配管の支持・接合・末端処理を確認した後、規定の方法・圧力・時間で水圧試験を行い、漏水・圧力低下を確認する。','試験結果を記録し、不具合箇所は原因を除去して再試験する。','合格後に保温を行い、防火区画貫通部は認定工法・指定材料・施工範囲を確認し、継目の防湿・防露処理を行う。'],rubric:['試験条件・漏水確認','記録・是正・再試験','保温・防火区画の適合']},
+ {id:'ts4',cat:'衛生設備',title:'ステンレス鋼管の溶接・異種金属接触',prompt:'ステンレス鋼管のTIG溶接と支持金物の施工について、溶接品質および異種金属接触腐食を防ぐための留意事項を記述してください。',hint:'関連する既存問題：se20・se21（バックシールド・異種金属接触腐食）。',model:['TIG溶接時は裏面側にも適切なバックシールドを行い、内面溶接部の酸化スケール発生を抑制する。','溶接条件・開先・清浄度・溶接後の外観を確認し、必要な検査・洗浄を行う。','異種金属の支持材と直接接触する箇所は絶縁材・樹脂製支持材等を用い、結露水や水分の滞留を防ぐ。'],rubric:['バックシールドの目的','溶接前後の品質確認','異種金属接触腐食対策']},
+ {id:'ts5',cat:'衛生設備',title:'FRP製浄化槽の据付け',prompt:'FRP製浄化槽の搬入・据付け・埋戻しにおいて、製品確認、槽本体の水平・漏水、沈下防止の観点から施工上の留意事項を記述してください。',hint:'関連する既存問題：se16・se17（FRP製浄化槽）。',model:['搬入時に型式・認定表示・処理能力等を確認し、損傷の有無を点検する。','基礎・床付けを整え、槽本体の水平を確認し、水張り等により漏水の有無を確認する。','掘削深さ・基礎厚・埋戻し材・締固めを適切に管理し、過掘りや偏った埋戻しによる不等沈下を防止する。'],rubric:['製品・搬入確認','水平・漏水確認','基礎・埋戻し・沈下防止']}
+];
+let activeTech=null, mockTick=null, mockRemaining=165*60, mockStarted=false, mockSelected='air';
+function renderTech(cat){
+ const list=TECH.filter(x=>x.cat===cat); const box=document.getElementById('techList');
+ document.getElementById('techEditor').classList.add('hide');
+ box.innerHTML=list.map(x=>`<div class="techitem" data-tech="${x.id}"><b>${x.title}</b><p>${x.prompt}</p><p>保存済み：${(S.techAnswers||{})[x.id]?'あり':'なし'}</p></div>`).join('');
+ box.querySelectorAll('[data-tech]').forEach(el=>el.onclick=()=>openTech(el.dataset.tech));
+}
+function openTech(id){activeTech=TECH.find(x=>x.id===id); if(!activeTech)return;
+ document.getElementById('techCat').textContent=activeTech.cat; document.getElementById('techTitle').textContent=activeTech.title;
+ document.getElementById('techPrompt').textContent=activeTech.prompt; document.getElementById('techHint').textContent=activeTech.hint;
+ document.getElementById('techAnswer').value=(S.techAnswers||{})[id]||''; document.getElementById('techModel').classList.add('hide');
+ document.getElementById('techEditor').classList.remove('hide'); document.getElementById('techEditor').scrollIntoView({behavior:'smooth'});
+}
+document.getElementById('btnTechAir').onclick=()=>renderTech('空調設備');
+document.getElementById('btnTechSan').onclick=()=>renderTech('衛生設備');
+document.getElementById('btnTechSave').onclick=()=>{if(!activeTech)return;S.techAnswers=S.techAnswers||{};S.techAnswers[activeTech.id]=document.getElementById('techAnswer').value;save();toast('記述答案を保存しました');renderTech(activeTech.cat);};
+document.getElementById('btnTechModel').onclick=()=>{if(!activeTech)return;const m=document.getElementById('techModel');m.innerHTML=`<div class="note"><b>模範要点（学習用補足・公式解答ではありません）</b><ul>${activeTech.model.map(x=>`<li>${x}</li>`).join('')}</ul><b>自己点検観点</b><ul>${activeTech.rubric.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;m.classList.remove('hide');};
+const MOCK=[
+ {id:'m1',title:'問題1　設備全般（必須）',prompt:'設備工事の施工計画・品質管理に関する技術的事項を記述してください。次の観点を含めること：①施工前の確認事項 ②施工中の品質確保 ③施工後の検査・記録。',key:'設計図書・施工要領書・承認図の照合、材料受入・保管、施工条件・支持・接合・清掃、試験検査、記録と是正。'},
+ {id:'m2',title:'問題2　工程管理（必須）',prompt:'複数工種が輻輳する建築設備工事で、工程遅延を防ぐための管理方法を記述してください。①事前計画 ②進捗把握 ③遅延発生時の対応を含めること。',key:'全体・詳細工程の整合、クリティカル工程・先行条件の把握、週次等の実績確認、他工種調整、資機材・人員・作業区画の再調整、変更履歴の記録。'},
+ {id:'m3',title:'問題3　安全管理（必須）',prompt:'設備配管・ダクト工事で高所作業と重量物搬入が同時期に行われる場合の安全管理について記述してください。①危険要因 ②作業前の措置 ③作業中の確認を含めること。',key:'作業手順・リスクアセスメント、作業床・墜落防止、揚重計画・立入区画・合図者、工具・保護具点検、作業間調整、指揮命令系統と巡視。'},
+ {id:'m4',title:'問題4　空調設備（選択）',prompt:'空調設備の施工に関する技術的事項を記述してください。設備の特徴、施工上の留意点、特定条件で重要となる措置・確認を具体的に述べること。',key:'ダクト・冷温水配管・機器据付・保温・風量調整・総合試運転等から、対象設備の特徴と施工条件に対応した具体的な措置、測定・検査方法を結び付けて記述。'},
+ {id:'m5',title:'問題5　衛生設備（選択）',prompt:'衛生設備の施工に関する技術的事項を記述してください。設備の特徴、施工上の留意点、特定条件で重要となる措置・確認を具体的に述べること。',key:'給水・給湯・排水通気・タンク・ポンプ等から、衛生性・水理・保守性・耐久性を踏まえ、具体的な施工措置と試験・検査を記述。'}
+];
+function startMock(){
+ document.getElementById('mockIntro').classList.add('hide');document.getElementById('mockReview').classList.add('hide');document.getElementById('mockRun').classList.remove('hide');
+ mockRemaining=165*60;mockStarted=true;
+ document.getElementById('mockQuestions').innerHTML=MOCK.map((q,i)=>`<div class="card" style="margin:12px 0"><h3>${q.title}</h3><p style="font-size:12px;line-height:1.7">${q.prompt}</p><textarea id="ans_${q.id}" rows="6" placeholder="解答を入力してください"></textarea><div style="margin-top:8px;font-size:12px">自己採点（0〜25点）： <select id="score_${q.id}" style="background:#0c1626;color:var(--txt);border:1px solid #314967;border-radius:7px;padding:7px"><option value="0">0</option><option value="5">5</option><option value="10">10</option><option value="15">15</option><option value="20">20</option><option value="25">25</option></select></div></div>`).join('')+`<div class="card"><b>選択問題</b><p style="font-size:12px">問題4・問題5のうち、解答する1問を選択してください。</p><label><input type="radio" name="mockchoice" value="m4" checked> 問題4 空調設備</label><br><label><input type="radio" name="mockchoice" value="m5"> 問題5 衛生設備</label></div>`;
+ updateMockTimer();clearInterval(mockTick);mockTick=setInterval(()=>{mockRemaining--;updateMockTimer();if(mockRemaining<=0){clearInterval(mockTick);finishMock(true);}},1000);
+}
+function updateMockTimer(){const mm=Math.floor(mockRemaining/60),ss=mockRemaining%60;document.getElementById('mockTimer').textContent=String(mm).padStart(3,'0')+':'+String(ss).padStart(2,'0');document.getElementById('mockTimeBar').style.width=Math.max(0,mockRemaining/(165*60)*100)+'%';}
+function finishMock(timeout=false){clearInterval(mockTick);mockStarted=false;const choice=document.querySelector('input[name="mockchoice"]:checked')?.value||'m4';
+ const chosen=MOCK.filter(q=>['m1','m2','m3',choice].includes(q.id));const reviews=[];let total=0;
+ for(const q of chosen){const ans=document.getElementById('ans_'+q.id)?.value||'';const n=ans.trim().length;const score=ans.trim()?Number(document.getElementById('score_'+q.id)?.value||0):0;total+=score;reviews.push({q,ans,score});}
+ S.mockHistory=S.mockHistory||[];S.mockHistory.unshift({date:new Date().toISOString(),score:total,choice,timeout});S.mockHistory=S.mockHistory.slice(0,20);save();
+ document.getElementById('mockRun').classList.add('hide');document.getElementById('mockReview').classList.remove('hide');
+ const status=total>=70?'目標ライン（70%）':total>=60?'基準目安（60%）':'要強化（60%未満）';
+ document.getElementById('mockScore').innerHTML=`<div style="font-size:30px;font-weight:900;color:${total>=70?'var(--green)':total>=60?'var(--gold)':'var(--red)'}">${total} / 100</div><b>${status}</b><p style="font-size:11px;color:var(--dim)">これは文字数を含む簡易自己評価補助であり、公式採点・合否判定ではありません。解答内容の技術的妥当性は必ず模範要点と照合してください。${timeout?'（時間終了）':''}</p>`;
+ document.getElementById('mockReviewItems').innerHTML=reviews.map(r=>`<div class="card" style="margin:10px 0"><b>${r.q.title}</b><p style="font-size:11px">入力文字数：${r.ans.trim().length}字／自己採点：${r.score}/25</p><p style="font-size:12px;line-height:1.7"><b>確認すべき要点：</b>${r.q.key}</p></div>`).join('');
+}
+document.getElementById('btnMockStart').onclick=startMock;
+document.getElementById('btnMockSubmit').onclick=()=>{if(confirm('解答を提出して自己評価へ進みますか？'))finishMock(false);};
+document.getElementById('btnMockAgain').onclick=()=>{document.getElementById('mockReview').classList.add('hide');document.getElementById('mockIntro').classList.remove('hide');};
+
+/* ================= INIT ================= */
+S.lv = levelFromExp(S.exp);
+renderHome();
+renderSetup();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+}
+</script>
+</body>
+</html>
